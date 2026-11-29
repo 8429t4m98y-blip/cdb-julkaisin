@@ -1656,11 +1656,13 @@
     "tili": "teamera",
     "caption": "YKS NEUVO KISADIEETILLE LÄHTEVÄLLE? 🤔\n\n\"Oo itelles rehellinen, että oot oikeesti valmis kisadieetille.\" Niin taloudellisesti, terveydellisesti ja psyykkisesti. \n\nValmennushakemukset: team-era.com",
     "aika": "2026-11-29T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "mikkefriman"
     ],
-    "video": "media/era-uusinta-neuvo-kisadieetille.mp4"
+    "video": "media/era-uusinta-neuvo-kisadieetille.mp4",
+    "media_id": "18049982150639100",
+    "julkaistu_aika": "2026-11-29T08:00:10.830236+00:00"
   },
   {
     "id": "era-uusinta-treenivideot-asiakkailta",
@@ -1749,8 +1751,10 @@
     "kuva": "kuvat/mk16.jpg",
     "caption": "Ennakkohinta päättyy tänään.\n\nCDB:n valmennusseminaarin lippu maksaa 59 € vielä tänään tai kunnes ennakkoliput on myyty. Huomisesta alkaen lippu maksaa 79 €.\n\nSeminaari on la 6.2.2027 Salmisaaren Lipan auditoriossa Helsingissä. Lippuun kuuluu kolme luentoa, loppupaneeli ja tallenne.\n\nLiput: coachesdatabase.fi/?k=cdb-ennakko-su\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #verkkovalmentaja #fitnessvalmentaja #kisavalmentaja",
     "aika": "2026-11-29T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 26.11. klo 8.14 «kyllä» (su mk16; «jäljellä X» -rivi pois, Miika 7.18 «Kaksi poistetaan»)",
-    "lahde": "Claude Miikan kanssa"
+    "lahde": "Claude Miikan kanssa",
+    "media_id": "18117834089144127",
+    "julkaistu_aika": "2026-11-29T08:00:10.830236+00:00"
   }
 ]
