@@ -1768,5 +1768,41 @@
       "miikameier"
     ],
     "video": "media/era-uusinta-treenitavoitteet.mp4"
+  },
+  {
+    "id": "mk-18",
+    "otsikko": "CDB mk-18 — Näin seminaarivalmistelut etenevät (karuselli 2 diaa)",
+    "tili": "cdb",
+    "kuvat": [
+      "kuvat/mk18-1.jpg",
+      "kuvat/mk18-2.jpg"
+    ],
+    "caption": "Näin seminaarivalmistelut etenevät.\n\nLuennot nauhoitetaan. Tallenne lähetetään jokaiselle lipun ostaneelle sähköpostiin viimeistään viiden arkipäivän kuluessa seminaarista.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä. Ruoholahden metroasemalta Lippaan pääsee alle kahdeksassa minuutissa.\n\nSeuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nPuhumassa Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala).\n\nLiput: coachesdatabase.fi/?k=cdb-valmistelut\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
+    "aika": "2026-12-02T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
+    "lahde": "Claude Miikan kanssa"
+  },
+  {
+    "id": "mk-19",
+    "otsikko": "CDB mk-19 — Paneelin juontavat järjestäjät (1 dia)",
+    "tili": "cdb",
+    "kuva": "kuvat/mk19.jpg",
+    "caption": "Loppupaneelin juontavat Miika Meier ja Eve Luhtala.\n\nSeminaarivalmistelut etenevät. Paneelin kysymykset tulevat yleisöltä, ja oman kysymyksen voi jättää etukäteen seminaarin sivulla.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä, ja luennot nauhoitetaan. Seuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nPuhumassa Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala).\n\nLiput: coachesdatabase.fi/?k=cdb-juontajat\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
+    "aika": "2026-12-05T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
+    "lahde": "Claude Miikan kanssa"
+  },
+  {
+    "id": "mk-20",
+    "otsikko": "CDB mk-20 — Mitä kysyisit heiltä? (1 dia)",
+    "tili": "cdb",
+    "kuva": "kuvat/mk20.jpg",
+    "caption": "Mitä kysyisit puhujilta?\n\nSeminaarivalmistelut etenevät, ja loppupaneelin kysymyksiä otetaan vastaan. Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala) käyvät paneelissa läpi yleisön lähettämiä kysymyksiä.\n\nOman kysymyksen voi jättää seminaarin sivulla.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä, ja luennot nauhoitetaan. Seuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nLiput: coachesdatabase.fi/?k=cdb-kysy\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
+    "aika": "2026-12-06T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
+    "lahde": "Claude Miikan kanssa"
   }
 ]
