@@ -1844,5 +1844,15 @@
     "tila": "odottaa",
     "video": "media/mon-j34-k5-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j34-k6-julkaisu",
+    "otsikko": "mon-j34-k6-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Juttelin yhen kanssa, et onkohan Saarisen Esalla joku pimeä puoli, ku se on aina niin positiivinen. Tai Elastisella, ku se on aina jotenkin niin energinen.\n\nJos kaikilt ihmisilt löytyy joku pimee puoli, nii mulla se on varmaan ruokailu. Se on jotenkin niin hankalaa 🤷🏻‍♂️",
+    "aika": "2026-12-06T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j34-k6-julkaisu.mp4",
+    "story": true
   }
 ]
