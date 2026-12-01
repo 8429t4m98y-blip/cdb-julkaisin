@@ -1804,5 +1804,15 @@
     "tila": "odottaa",
     "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
     "lahde": "Claude Miikan kanssa"
+  },
+  {
+    "id": "mon-j34-k2-julkaisu",
+    "otsikko": "mon-j34-k2-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Tehtiin Juhon kanssa päätös, et en kisaa enää, ainakaa SFU:n puolella. Samalla tuli lupa antaa painon nousta.\n\nOmissa energiatasoissa huomaa, miten paljo kivempaa elämä on, ku ei oo koko ajan nälkä ja äreysmittari ei nouse koneella. Mut silti joku ääni sanoo, et kehonkuva on tärkeempi ku energiataso. Ja se tuntuu niin typerältä sanoo ääneen 🙃",
+    "aika": "2026-12-02T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j34-k2-julkaisu.mp4",
+    "story": true
   }
 ]
