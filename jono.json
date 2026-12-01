@@ -1854,5 +1854,18 @@
     "tila": "odottaa",
     "video": "media/mon-j34-k6-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j34-k1-julkaisu",
+    "otsikko": "mon-j34-k1-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Jällee yks jakso monologia pihalla ja sehä ois numero 34! Oon asettanut itelleni aika kovat tavoitteet, et nyt mennään kohti miljoonaa euroa kahdessa vuodessa. Mut voiko olla, et paahdan kohti sitä miljoonaa nii kovaa vauhtia, et en muista elää tätä elämää? Tein myös tässä ison päätöksen, että en kisaa enää fitnesskilpailuissa. Olin pitkää kiikun kaakun, et meenkö keväällä kisaamaa vai en, mut nyt se on päätetty!\n\nJakso 34 aiheita:\n◾️ Me Bodiumporukalla varattiin lentoliput Kölniin FIBOon\n◾️ Korvaako Clauden äpit App Storen?\n◾️ Haluisin olla yhteiskunnan eteenpäin vievä voima\n◾️ Jos työyhteisö muuttuu mies ja läppäriks-versioks, nii tekoälyagentit ei tuu kaljalle\n◾️ Ruokailuhomma on mun pimeä puoli",
+    "aika": "2026-12-01T19:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "miikameier"
+    ],
+    "video": "media/mon-j34-k1-julkaisu.mp4",
+    "story": true
   }
 ]
