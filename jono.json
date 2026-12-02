@@ -1781,9 +1781,11 @@
     ],
     "caption": "Näin seminaarivalmistelut etenevät.\n\nLuennot nauhoitetaan. Tallenne lähetetään jokaiselle lipun ostaneelle sähköpostiin viimeistään viiden arkipäivän kuluessa seminaarista.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä. Ruoholahden metroasemalta Lippaan pääsee alle kahdeksassa minuutissa.\n\nSeuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nPuhumassa Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala).\n\nLiput: coachesdatabase.fi/?k=cdb-valmistelut\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
     "aika": "2026-12-02T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
-    "lahde": "Claude Miikan kanssa"
+    "lahde": "Claude Miikan kanssa",
+    "media_id": "17966999928252506",
+    "julkaistu_aika": "2026-12-02T16:00:18.173881+00:00"
   },
   {
     "id": "mk-19",
@@ -1813,9 +1815,12 @@
     "tili": "monologi",
     "caption": "Tehtiin Juhon kanssa päätös, et en kisaa enää, ainakaa SFU:n puolella. Samalla tuli lupa antaa painon nousta.\n\nOmissa energiatasoissa huomaa, miten paljo kivempaa elämä on, ku ei oo koko ajan nälkä ja äreysmittari ei nouse koneella. Mut silti joku ääni sanoo, et kehonkuva on tärkeempi ku energiataso. Ja se tuntuu niin typerältä sanoo ääneen 🙃",
     "aika": "2026-12-02T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j34-k2-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18116316085884348",
+    "julkaistu_aika": "2026-12-02T16:00:18.173881+00:00",
+    "story_media_id": "18109216400343788"
   },
   {
     "id": "mon-j34-k3-julkaisu",
