@@ -1672,11 +1672,13 @@
     "tili": "teamera",
     "caption": "MISTÄ OOT MUUTTANU MIELES VALMENNUKSESSA? 🤔\n\nMikke on alkanu seuraamaan tarkemmin asiakkaiden treenivideoita ja pyytää niitä enemmän. Valmennuksen ja asiakkaiden tekemisen taso on menny selvästi ylöspäin, ku pysyy kärryillä miltä tekeminen näyttää käytännössä.\n\nValmennushakemukset: team-era.com",
     "aika": "2026-12-03T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "mikkefriman"
     ],
-    "video": "media/era-uusinta-treenivideot-asiakkailta.mp4"
+    "video": "media/era-uusinta-treenivideot-asiakkailta.mp4",
+    "media_id": "18145004200624755",
+    "julkaistu_aika": "2026-12-03T16:00:17.601500+00:00"
   },
   {
     "id": "mk-13",
@@ -1828,9 +1830,12 @@
     "tili": "monologi",
     "caption": "Mä priorisoin Bodiumia atm. 100%. Arki rullaa normaalisti ja melkein kaikki muu aika menee Bodiumiin.\n\nMe varattiin Bodiumin poppoolla Kölnin reissu FIBO messuille, eli lähetään kansainvälisille markkinoille pöhisemään. Siellä mennää kute viimeki vuonna, että suoraa käsipäivää et: \"Moro, mä oon Miika Suomesta ja me ollaa porukalla tehty tämmönen treeniäppi\"  Tulee huikee reissu 😄",
     "aika": "2026-12-03T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j34-k3-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18145699204614272",
+    "julkaistu_aika": "2026-12-03T16:00:17.601500+00:00",
+    "story_media_id": "18126018880937434"
   },
   {
     "id": "mon-j34-k4-julkaisu",
