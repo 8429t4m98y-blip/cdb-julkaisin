@@ -1843,9 +1843,12 @@
     "tili": "monologi",
     "caption": "Mietin, että jos multa jää työyhteisöt pois ja mä oon vaa mies ja läppäri, niin tuleeko jossain kohtaa tyhjyyden tunne. Kalenteri on täynnä tapahtumia ihmisten kanssa, mut onko ne sit jotenkin pinnallisia ihmisiä?\n\nLisäks Claude sano sparratessa hyvin, että mies ja läppäri tyylillä noi \"tekoälyagentit ei tuu kaljalle sun kanssa\" ja sehä pitää iha paikkansa myös 😁",
     "aika": "2026-12-04T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j34-k4-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "17959773411336272",
+    "julkaistu_aika": "2026-12-04T16:00:16.248039+00:00",
+    "story_media_id": "18596589964068713"
   },
   {
     "id": "mon-j34-k5-julkaisu",
