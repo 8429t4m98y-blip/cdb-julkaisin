@@ -1796,9 +1796,11 @@
     "kuva": "kuvat/mk19.jpg",
     "caption": "Loppupaneelin juontavat Miika Meier ja Eve Luhtala.\n\nSeminaarivalmistelut etenevät. Paneelin kysymykset tulevat yleisöltä, ja oman kysymyksen voi jättää etukäteen seminaarin sivulla.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä, ja luennot nauhoitetaan. Seuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nPuhumassa Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala).\n\nLiput: coachesdatabase.fi/?k=cdb-juontajat\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
     "aika": "2026-12-05T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
-    "lahde": "Claude Miikan kanssa"
+    "lahde": "Claude Miikan kanssa",
+    "media_id": "18129866168514299",
+    "julkaistu_aika": "2026-12-05T16:00:12.697361+00:00"
   },
   {
     "id": "mk-20",
@@ -1856,9 +1858,12 @@
     "tili": "monologi",
     "caption": "Oon asettanut itelleni aika kovat tavoitteet. Nyt mennään kohti miljoonaa euroa kahdessa vuodessa, ja mitä enemmän siitä puhuu, sitä konkreettisemmalta se tuntuu.\n\nVoi olla et oon yltiömäisen optimistinen. Mut jos ei tuu miljoonia ja tulee vaan persnettoa, nii ainaki on yritetty ja opittu alasta ihan älyttömästi 🚀",
     "aika": "2026-12-05T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j34-k5-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18045031013660720",
+    "julkaistu_aika": "2026-12-05T16:00:12.697361+00:00",
+    "story_media_id": "18093736688264887"
   },
   {
     "id": "mon-j34-k6-julkaisu",
