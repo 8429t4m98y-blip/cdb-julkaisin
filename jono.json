@@ -1767,11 +1767,13 @@
     "tili": "teamera",
     "caption": "MISTÄ OOT MUUTTANU MIELES VALMENNUKSESSA? 🤔\n\nMiika laittaa nykyään valmennettaville treenitavoitteet. Se helpottaa huomattavasti kehityksen seurantaa ja tavoitteiden saavuttamista.\n\nValmennushakemukset: team-era.com",
     "aika": "2026-12-06T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier"
     ],
-    "video": "media/era-uusinta-treenitavoitteet.mp4"
+    "video": "media/era-uusinta-treenitavoitteet.mp4",
+    "media_id": "18419277448085859",
+    "julkaistu_aika": "2026-12-06T08:00:11.838764+00:00"
   },
   {
     "id": "mk-18",
