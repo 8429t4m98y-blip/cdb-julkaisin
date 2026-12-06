@@ -1811,9 +1811,11 @@
     "kuva": "kuvat/mk20.jpg",
     "caption": "Mitä kysyisit puhujilta?\n\nSeminaarivalmistelut etenevät, ja loppupaneelin kysymyksiä otetaan vastaan. Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala) käyvät paneelissa läpi yleisön lähettämiä kysymyksiä.\n\nOman kysymyksen voi jättää seminaarin sivulla.\n\nPaikka on Salmisaaren Lipan auditorio Helsingissä, ja luennot nauhoitetaan. Seuraavaksi puhujat tarkentavat luentojensa aiheet.\n\nLiput: coachesdatabase.fi/?k=cdb-kysy\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
     "aika": "2026-12-06T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 1.12. klo 7.10 «vie jonoon» (A k2 «muuten ok»; B = B1-yläotsikko + B3-rivit + B2-osoite keskitettynä; C = C1 + C3-kupla + C2-tekstivärit)",
-    "lahde": "Claude Miikan kanssa"
+    "lahde": "Claude Miikan kanssa",
+    "media_id": "18047560010683111",
+    "julkaistu_aika": "2026-12-06T16:00:10.827605+00:00"
   },
   {
     "id": "mon-j34-k2-julkaisu",
@@ -1873,9 +1875,12 @@
     "tili": "monologi",
     "caption": "Juttelin yhen kanssa, et onkohan Saarisen Esalla joku pimeä puoli, ku se on aina niin positiivinen. Tai Elastisella, ku se on aina jotenkin niin energinen.\n\nJos kaikilt ihmisilt löytyy joku pimee puoli, nii mulla se on varmaan ruokailu. Se on jotenkin niin hankalaa 🤷🏻‍♂️",
     "aika": "2026-12-06T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j34-k6-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18033008768863719",
+    "julkaistu_aika": "2026-12-06T16:00:10.827605+00:00",
+    "story_media_id": "18100532792393815"
   },
   {
     "id": "mon-j34-k1-julkaisu",
