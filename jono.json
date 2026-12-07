@@ -1919,5 +1919,18 @@
     ],
     "media_id": "17968083644996921",
     "julkaistu_aika": "2026-12-02T17:09:03.959410+00:00"
+  },
+  {
+    "id": "mon-j35-k1-julkaisu",
+    "otsikko": "mon-j35-k1-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Jakso nro 35!! Miks koen, et mul ei oo rajoja, muutaku aika ja kaiken lisäks oon tullu siihe lopputuloksee, et mä tarvin bisneskoutsin 🤝\n\nStartup-pöhinätapahtumassa tutustuin kaveriin, joka kysyi multa, mitkä rajoittaa mua. Totesin, et mua ei rajota mikää. Nään vaa mahdollisuuksia, mut hetken mietittyäni tajusin kuitenki, et ainut rajaava tekijä on aika. Podcastia tehdessä ymmärsin taas myös paremmi, et tekoäly on se mikä poisti mul kaikki rajat.\n\nJakso 35 aiheita:\n◾️ Mun vessanpöntön kansi on rikki\n◾️ Bodiumin pitch englanniks meni aivan vihkoon\n◾️ Missä menee se raja, että suorittaa joulua?\n◾️ Gemini roast\n◾️ Verkostoituminen avartaa elämää",
+    "aika": "2026-12-07T20:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "miikameier"
+    ],
+    "video": "media/mon-j35-k1-julkaisu.mp4",
+    "story": true
   }
 ]
