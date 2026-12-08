@@ -1935,5 +1935,22 @@
     "media_id": "18135992159494490",
     "julkaistu_aika": "2026-12-07T18:00:15.854838+00:00",
     "story_media_id": "17917153092478894"
+  },
+  {
+    "id": "mk-21",
+    "otsikko": "CDB mk-21 — Utti Hietala: Arki matalassa rasvaprosentissa (karuselli 2 diaa, collab)",
+    "tili": "cdb",
+    "kuvat": [
+      "kuvat/mk21-1.jpg",
+      "kuvat/mk21-2.jpg"
+    ],
+    "caption": "Utti Hietala (@uttihietala) puhuu CDB:n valmennusseminaarissa aiheesta «Arki matalassa rasvaprosentissa».\n\nLuennolla Utti käy läpi syömistä, harjoittelua ja palautumista matalassa rasvaprosentissa.\n\nUtti on kilpaillut kehonrakennuksessa 27 kertaa vuodesta 2006, ja hänen valmennettavillaan on SM-, PM- ja EM-mitaleita.\n\nSeminaari on lauantaina 6.2.2027 Helsingissä. Utin luento alkaa klo 14.30, ja päivä päättyy paneeliin, jossa Utti, Tuomas Rytkönen (@atleettinenpartasuu) ja Juho Suomi (@juhosuom) vastaavat yleisön kysymyksiin.\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €.\n\nLiput: coachesdatabase.fi/?k=utti\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #fitnessvalmennus #ravitsemus #kehonkoostumus",
+    "aika": "2026-12-09T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "uttihietala"
+    ],
+    "hyvaksynta": "Miika 7.12. klo 19.26 kuvat «Y3 on paras. Nyt tää on valmis»; jonoon 8.12. klo 7.38 «Kakkonen ok» (ilman Juhon kuittausta)",
+    "lahde": "Claude Miikan kanssa"
   }
 ]
