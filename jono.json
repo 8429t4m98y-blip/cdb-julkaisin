@@ -1946,12 +1946,14 @@
     ],
     "caption": "Utti Hietala (@uttihietala) puhuu CDB:n valmennusseminaarissa aiheesta «Arki matalassa rasvaprosentissa».\n\nLuennolla Utti käy läpi syömistä, harjoittelua ja palautumista matalassa rasvaprosentissa.\n\nUtti on kilpaillut kehonrakennuksessa 27 kertaa vuodesta 2006, ja hänen valmennettavillaan on SM-, PM- ja EM-mitaleita.\n\nSeminaari on lauantaina 6.2.2027 Helsingissä. Utin luento alkaa klo 14.30, ja päivä päättyy paneeliin, jossa Utti, Tuomas Rytkönen (@atleettinenpartasuu) ja Juho Suomi (@juhosuom) vastaavat yleisön kysymyksiin.\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €.\n\nLiput: coachesdatabase.fi/?k=utti\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #fitnessvalmennus #ravitsemus #kehonkoostumus",
     "aika": "2026-12-09T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "uttihietala"
     ],
     "hyvaksynta": "Miika 7.12. klo 19.26 kuvat «Y3 on paras. Nyt tää on valmis»; jonoon 8.12. klo 7.38 «Kakkonen ok» (ilman Juhon kuittausta)",
-    "lahde": "Claude Miikan kanssa"
+    "lahde": "Claude Miikan kanssa",
+    "media_id": "17992974516113958",
+    "julkaistu_aika": "2026-12-09T16:00:14.458821+00:00"
   },
   {
     "id": "mon-j35-k2-julkaisu",
@@ -1959,9 +1961,12 @@
     "tili": "monologi",
     "caption": "Mulla on semmonen fiilis, et mä tarviin bisnesvalmentajan. Karsin jo kymmenestä projektista kahteen ja 414 tehtävästä kymmenee, mut pystyisin vielä paremmin keskittyy oikeisiin asioihin, jos saisin ulkopuiolista jeesiä.\n\nMul on nyt yks potentiaaline ehdokas, eli vähän sama fiilis ku silloin, ku tapasin mun vanhan terapeutin. Olin siin terapias viis vuotta ja se oli ihan valtava elämänmuutos 🤔",
     "aika": "2026-12-09T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j35-k2-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18097670588676318",
+    "julkaistu_aika": "2026-12-09T16:00:14.458821+00:00",
+    "story_media_id": "18202167190347524"
   },
   {
     "id": "mon-j35-k5-julkaisu",
