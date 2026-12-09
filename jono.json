@@ -1962,5 +1962,15 @@
     "tila": "odottaa",
     "video": "media/mon-j35-k2-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j35-k5-julkaisu",
+    "otsikko": "mon-j35-k5-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Gemini roastasi mun Monologin. Ja ne oli aivan sairaan hyviä. Vika roasti oli, että jos joku alkaa mun kaa deittailee, nii ensitreffien lopuksi lähtee Google Meet kalenterikutsu, alennuskoodi Bodiumiin ja 15 minuutin jälkianalyysi seuraavan viikon Monologissa.\n\nTotesin vaa, et monologin jälkianalyysilt ei voi välttyä, se tulee samassa paketissa. Täytyy varmaa tehdä valmiiks ekoille deiteille jo vaitiolosoppari, jos ei haluu päätyä podcastii 😁",
+    "aika": "2026-12-12T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j35-k5-julkaisu.mp4",
+    "story": true
   }
 ]
