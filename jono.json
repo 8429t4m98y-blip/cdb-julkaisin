@@ -1972,5 +1972,15 @@
     "tila": "odottaa",
     "video": "media/mon-j35-k5-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j35-k3-julkaisu",
+    "otsikko": "mon-j35-k3-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Himassa vähän kotiasiat tuppaa venymää, ku priorisoin kaikkee muuta sen edelle. \n\nMul on edellee vessanpöntön kansi rikki, ku siitä hajos semmonen muovilärpykkä. Toki oon käyny kahessa kaupassa kattomassa kiinnikettä siihen, mut niitä ei oo löytyny sieltä. Nukkumaanmenoajat venyy ja vähän jää liian paljon jää asoita roikkumaan. \n\nEli taas se ratkaisu olis, että pikkusen vähemmän tietokonetta ja enemmän kotihommia 😌",
+    "aika": "2026-12-10T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j35-k3-julkaisu.mp4",
+    "story": true
   }
 ]
