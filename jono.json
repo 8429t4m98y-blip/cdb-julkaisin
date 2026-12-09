@@ -1982,5 +1982,15 @@
     "tila": "odottaa",
     "video": "media/mon-j35-k3-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j35-k4-julkaisu",
+    "otsikko": "mon-j35-k4-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Mietin, et pitäskö laittaa joululle tavoite, et lukis vaikka kolme kirjaa loman aikana. Sit siihen päälle vähä juoksua, saunomista, ristikoita, kattois Amazing Racea ja YouTube-sarjaa golfareista. Alkaa kertyy täskejä ja tulee fiilis, et kauheesti on asioita, mitä jouluna pitäs tehä.\n\nMutta mis menee se raja, et alkaa suorittaa joulua?!",
+    "aika": "2026-12-11T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j35-k4-julkaisu.mp4",
+    "story": true
   }
 ]
