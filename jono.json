@@ -1997,5 +1997,18 @@
     "tila": "odottaa",
     "video": "media/mon-j35-k4-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "era-lf3-k1",
+    "otsikko": "era-lf3-k1 (julkaise_kaikkialle)",
+    "tili": "teamera",
+    "caption": "ERA:n URHEILIJAT KOLMINKERTAISTUIVAT 🏆\n\nViime longformin aikaan meillä oli yks valmennettava, joka oli just alottanut. Nyt heitä on jo kolme!\n\nJos kaikki menee hienosti maaliin, kaks ERA:n kisaajaa saatetaan nähdä lavalla jo ens keväänä. Mikke ajatteli vievänsä ekat kisaajat lavalle vasta 2028, mut toisin kävi 😁🤝",
+    "aika": "2026-12-10T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "miikameier",
+      "mikkefriman"
+    ],
+    "video": "media/era-lf3-k1.mp4"
   }
 ]
