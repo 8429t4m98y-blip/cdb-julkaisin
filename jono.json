@@ -1984,9 +1984,12 @@
     "tili": "monologi",
     "caption": "Himassa vähän kotiasiat tuppaa venymää, ku priorisoin kaikkee muuta sen edelle. \n\nMul on edellee vessanpöntön kansi rikki, ku siitä hajos semmonen muovilärpykkä. Toki oon käyny kahessa kaupassa kattomassa kiinnikettä siihen, mut niitä ei oo löytyny sieltä. Nukkumaanmenoajat venyy ja vähän jää liian paljon jää asoita roikkumaan. \n\nEli taas se ratkaisu olis, että pikkusen vähemmän tietokonetta ja enemmän kotihommia 😌",
     "aika": "2026-12-10T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j35-k3-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18126181864958573",
+    "julkaistu_aika": "2026-12-10T16:00:20.398442+00:00",
+    "story_media_id": "17892029262485154"
   },
   {
     "id": "mon-j35-k4-julkaisu",
@@ -2004,11 +2007,13 @@
     "tili": "teamera",
     "caption": "ERA:n URHEILIJAT KOLMINKERTAISTUIVAT 🏆\n\nViime longformin aikaan meillä oli yks valmennettava, joka oli just alottanut. Nyt heitä on jo kolme!\n\nJos kaikki menee hienosti maaliin, kaks ERA:n kisaajaa saatetaan nähdä lavalla jo ens keväänä. Mikke ajatteli vievänsä ekat kisaajat lavalle vasta 2028, mut toisin kävi 😁🤝",
     "aika": "2026-12-10T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier",
       "mikkefriman"
     ],
-    "video": "media/era-lf3-k1.mp4"
+    "video": "media/era-lf3-k1.mp4",
+    "media_id": "18137444038775599",
+    "julkaistu_aika": "2026-12-10T16:00:20.398442+00:00"
   }
 ]
