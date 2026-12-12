@@ -5,6 +5,8 @@ julkaise.py voi antaa sen Metalle video_url-parametrina.
 
     python3 laheta_video.py <video.mp4> [tagi]      # vie ja tulostaa jonokentän
     python3 laheta_video.py --poista <tagi>/<tiedosto.mp4>
+    lisälippu --kuiva (mihin tahansa kohtaan): tulostaa `KUIVA: …` eikä vie,
+    luo eikä poista mitään (GET-lukemiset tehdään).
 
 Miksi Release-liite eikä repo: 40–60 MB video jäisi julkiseen git-historiaan
 pysyvästi. Liite ei kasvata repoa, ja Meta seuraa GitHubin 302-uudelleenohjauksen
@@ -35,6 +37,7 @@ API = "https://api.github.com"
 UPLOADS = "https://uploads.github.com"
 HERE = os.path.dirname(os.path.abspath(__file__))
 OLETUSTAGI = "media"
+KUIVA = "--kuiva" in sys.argv[1:]
 
 
 def token():
@@ -49,6 +52,9 @@ def token():
 
 def api(method, url, data=None, headers=None, raw=False, salli=()):
     """salli = HTTP-koodit joista palautetaan None sen sijaan että pysähdyttäisiin."""
+    if KUIVA and method != "GET":   # takaportti: kaikki GitHubin kirjoitukset kulkevat tästä
+        print(f"KUIVA: {method} {url.split('?')[0]} (ei lähetetty)")
+        return {}
     h = {"Authorization": f"Bearer {token()}", "Accept": "application/vnd.github+json"}
     h.update(headers or {})
     body = data if raw else (json.dumps(data).encode() if data is not None else None)
@@ -67,6 +73,9 @@ def hae_tai_luo_release(tagi):
     rel = api("GET", f"{API}/repos/{REPO}/releases/tags/{urllib.parse.quote(tagi)}", salli=(404,))
     if rel:
         return rel
+    if KUIVA:
+        print(f"KUIVA: luisi releasen {tagi}")
+        return {"id": 0, "assets": []}
     return api("POST", f"{API}/repos/{REPO}/releases", {
         "tag_name": tagi,
         "name": f"Media: {tagi}",
@@ -93,6 +102,9 @@ def vie(polku, tagi):
         sys.exit(f"✗ liite {nimi!r} on jo tagissa {tagi!r}. Poista ensin: "
                  f"python3 laheta_video.py --poista {tagi}/{nimi}")
 
+    if KUIVA:
+        print(f"KUIVA: veisi {nimi} ({koko / 1_000_000:.1f} MB) releaseen {tagi}")
+        return
     print(f"→ Viedään {nimi} ({koko / 1_000_000:.1f} MB) → release {tagi} …")
     with open(polku, "rb") as f:
         res = api("POST",
@@ -181,6 +193,9 @@ def poista(viite):
               salli=(404,))
     for a in (rel or {}).get("assets", []):
         if a["name"] == nimi:
+            if KUIVA:
+                print(f"KUIVA: poistaisi liitteen {nimi} tagista {tagi}")
+                return
             api("DELETE", f"{API}/repos/{REPO}/releases/assets/{a['id']}")
             print(f"✓ poistettu liite {nimi} tagista {tagi}")
             return
@@ -191,9 +206,10 @@ def poista(viite):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
+    ARGS = [a for a in sys.argv[1:] if a != "--kuiva"]
+    if len(ARGS) < 1:
         sys.exit(__doc__.strip())
-    if sys.argv[1] == "--poista":
-        poista(sys.argv[2])
+    if ARGS[0] == "--poista":
+        poista(ARGS[1])
     else:
-        vie(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else OLETUSTAGI)
+        vie(ARGS[0], ARGS[1] if len(ARGS) > 1 else OLETUSTAGI)

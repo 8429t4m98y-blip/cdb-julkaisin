@@ -8,7 +8,12 @@
 # tiedostossa olivat sekä Metan julkaisutoken että GitHub-token, jolloin
 # yhden tiedoston vuoto olisi kaatanut molemmat. Blast radius pienempi kun
 # jokainen salaisuus asuu sen työn vieressä joka sitä käyttää.
+# Kuiva-ajo: `KUIVA=1 bash push.sh` tai `bash push.sh --kuiva` ei työnnä mitään,
+# vaan tulostaa `KUIVA: …`-rivin (portit ja git fetch ajetaan).
 set -euo pipefail
+
+KUIVA="${KUIVA:-}"
+for _a in "$@"; do [ "$_a" = "--kuiva" ] && KUIVA=1; done
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 ENV_FILE="$DIR/.env"
@@ -90,6 +95,11 @@ git -C "$DIR" fetch origin --quiet
 # "jono lähti ulos".
 if [ "$(git -C "$DIR" rev-parse HEAD)" = "$(git -C "$DIR" rev-parse origin/main)" ]; then
   echo "ℹ️  HEAD on jo sama kuin origin/main — ei mitään työnnettävää. Jono ei muuttunut."
+  exit 0
+fi
+
+if [ -n "$KUIVA" ]; then
+  echo "KUIVA: työntäisi HEAD:main -> origin ($REPO)"
   exit 0
 fi
 
