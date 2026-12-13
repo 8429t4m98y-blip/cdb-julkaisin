@@ -2028,11 +2028,13 @@
     "tili": "teamera",
     "caption": "SYKSYN KISOISSA TASO OLI JÄLLEEN KERRAN KOVA 🏆\n\nMuutama vuos sitte kisoissa oli yksittäisiä todella hyviä kisaajia, kun nyt tuntuu, et jo finaaliin pääsy vaatii kovan tekijän.\n\nJa näkyyhä tää myö siinä, että Suomi on menestynyt jo kansainvälisestikkin aivan älyttömän hyvin 💪🏻",
     "aika": "2026-12-13T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier",
       "mikkefriman"
     ],
-    "video": "media/era-lf3-k2.mp4"
+    "video": "media/era-lf3-k2.mp4",
+    "media_id": "17970601332218040",
+    "julkaistu_aika": "2026-12-13T08:00:12.640622+00:00"
   }
 ]
