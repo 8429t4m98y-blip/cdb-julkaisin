@@ -31,6 +31,10 @@ Meta hakee median itse annetusta osoitteesta, joten repon on oltava julkinen
 ja osoitteen toimittava ilman kirjautumista. Tämä on eri latauspolku kuin
 Instagram API/ig_publish_reel.py:n rupload — ja se on syy tämän olemassaoloon:
 rupload kaatuu yli ~60 s klipeillä, video_url ei [mitattu 2026-08-19].
+
+Kuiva-ajo: `python3 julkaise.py --kuiva` lukee jonon ja tiliä (GET), mutta ei
+julkaise, ei luo kontteja eikä kirjoita jono.json:ia; tulostaa rivit `KUIVA: …`.
+Ilman lippua käytös on entinen.
 """
 import json
 import os
@@ -43,6 +47,7 @@ from datetime import datetime, timezone
 
 BASE = "https://graph.facebook.com/v25.0"
 HERE = os.path.dirname(os.path.abspath(__file__))
+KUIVA = "--kuiva" in sys.argv[1:]   # S4: ei sivuvaikutuksia, vain `KUIVA:`-rivit
 JONO_PATH = os.path.join(HERE, "jono.json")
 
 # Uudelleenyritys saman ajon sisällä (Metan container-kilpajuoksu).
@@ -220,12 +225,18 @@ def tallenna(jono):
     virhe-riveille). Videolla yksi rivi kestää jopa ~11 min, joten ikkuna oli
     aito, ei teoreettinen.
     """
+    if KUIVA:
+        print("KUIVA: kirjoittaisi jono.json:n")
+        return
     with open(JONO_PATH, "w", encoding="utf-8") as f:
         json.dump(jono, f, ensure_ascii=False, indent=2)
         f.write("\n")
 
 
 def api_post(path, params):
+    if KUIVA:   # takaportti: kaikki Graph API -kirjoitukset kulkevat tästä
+        print(f"KUIVA: POST {BASE}/{path} (ei lähetetty)")
+        return {"id": "KUIVA"}
     data = urllib.parse.urlencode(params).encode()
     req = urllib.request.Request(f"{BASE}/{path}", data=data, method="POST")
     with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as r:
@@ -456,6 +467,10 @@ def hoida_story(ig_id, token, url, item, jono, aika, tarkista_tili):
             item.pop(kentta, None)
         tallenna(jono)
 
+    if KUIVA:
+        print(f"KUIVA: julkaisisi storyn riville {item.get('id')}")
+        return True
+
     if tarkista_tili:
         vanha = story_jo_julkaistu(ig_id, token, aika)
         if vanha:
@@ -662,6 +677,11 @@ def main():
                 _item.pop("lapsi_idt", None)
             tallenna(jono)
 
+        if KUIVA:
+            print(f"KUIVA: julkaisisi {item['id']} → @{tili} ({laji})")
+            if story_url:
+                hoida_story(ig_id, token, story_url, item, jono, aika, tarkista_tili=False)
+            continue
         print(f"→ Julkaistaan {item['id']} → @{tili} ({laji}) …")
         try:
             if laji == "karuselli":
