@@ -2129,5 +2129,18 @@
     "media_id": "18172152112421609",
     "julkaistu_aika": "2026-12-14T16:00:12.852963+00:00",
     "story_media_id": "17990705307128729"
+  },
+  {
+    "id": "mk-23",
+    "otsikko": "mk-23 (julkaise_kaikkialle)",
+    "tili": "cdb",
+    "caption": "CDB:n valmennusseminaari ei ole vain valmentajille.\n\nJos treenaat tavoitteellisesti ja haluat kehittää omaa tietotaitoasi, päivä on myös sinulle. Juho Suomi (@juhosuom) puhuu kehityskauden ravitsemuksesta, Tuomas Rytkönen (@atleettinenpartasuu) ohjelmoinnista ja Utti Hietala (@uttihietala) arjesta matalassa rasvaprosentissa. Lopuksi puhujat vastaavat yleisön kysymyksiin.\n\nLauantaina 6.2.2027 Salmisaaressa, Helsingissä. Tallenne kuuluu lippuun.\n\nLiput: coachesdatabase.fi/?k=cdb-harrastaja-1",
+    "aika": "2026-12-16T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 15.12.: «Juho ei ole vielä vahvistanut tuota 0900, mutta ne voidaan silti julkaista»",
+    "kuvat": [
+      "kuvat/mk-23-01.jpg",
+      "kuvat/mk-23-02.jpg"
+    ]
   }
 ]
