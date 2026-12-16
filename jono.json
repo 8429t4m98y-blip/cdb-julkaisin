@@ -2079,13 +2079,15 @@
     "tili": "miikameier",
     "caption": "Bodiumin takana 1/4: Promptaamo hoitaa Bodiumin koodaamisen\n\nMe ollaan Markuksen kanssa osakkaina Bodiumissa ja työskennellään Promptaamossa\nPromptaamon työkalut on rakennettu niin, et päivitykset tulee alta aika yksikön ja todella maltillisilla kustannuksilla. Tätä on tekoälykoodaus ja tätä on promptaamo!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
     "aika": "2026-12-16T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "bodium.io",
       "markusdunder"
     ],
     "video": "media/mm-bodiumin-takana-1.mp4",
-    "collab_pakko": true
+    "collab_pakko": true,
+    "media_id": "18165386914503324",
+    "julkaistu_aika": "2026-12-16T16:00:19.965987+00:00"
   },
   {
     "id": "era-lf3-k4",
@@ -2135,11 +2137,13 @@
     "tili": "cdb",
     "caption": "CDB:n valmennusseminaari ei ole vain valmentajille.\n\nJos treenaat tavoitteellisesti ja haluat kehittää omaa tietotaitoasi, päivä on myös sinulle. Juho Suomi (@juhosuom) puhuu kehityskauden ravitsemuksesta, Tuomas Rytkönen (@atleettinenpartasuu) ohjelmoinnista ja Utti Hietala (@uttihietala) arjesta matalassa rasvaprosentissa. Lopuksi puhujat vastaavat yleisön kysymyksiin.\n\nLauantaina 6.2.2027 Salmisaaressa, Helsingissä. Tallenne kuuluu lippuun.\n\nLiput: coachesdatabase.fi/?k=cdb-harrastaja-1",
     "aika": "2026-12-16T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 15.12.: «Juho ei ole vielä vahvistanut tuota 0900, mutta ne voidaan silti julkaista»",
     "kuvat": [
       "kuvat/mk-23-01.jpg",
       "kuvat/mk-23-02.jpg"
-    ]
+    ],
+    "media_id": "18039770435911263",
+    "julkaistu_aika": "2026-12-16T16:00:19.965987+00:00"
   }
 ]
