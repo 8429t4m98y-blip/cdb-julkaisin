@@ -360,6 +360,8 @@ def luo_collab_kontti(ig_id, params, item):
         try:
             return api_post(f"{ig_id}/media", {**params, **collab})["id"]
         except urllib.error.HTTPError as e:
+            if item.get("collab_pakko"):
+                raise   # sovittu yhteisjulkaisu: ei koskaan ulos ilman collabia (Miika 16.12.)
             print(f"  … collab-kutsu hylättiin ({e.code}: {e.read().decode(errors='replace')[:300]}), luodaan kontti ilman collabia")
     cid = api_post(f"{ig_id}/media", params)["id"]
     if collab:

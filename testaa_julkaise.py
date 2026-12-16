@@ -109,6 +109,9 @@ del os.environ["IG_LOGIN_TOKEN"]
 t, k, _ = aja([rivi(kuva=None, video="media/v.mp4", tili="miikameier")])
 tarkista("ilman login-tokenia kuten ennen", k and all(p["access_token"] == "T" for _, _, p in k))
 
+t, k, _ = aja([rivi(collab=["x"], collab_pakko=True)], kaada_rivilla="collab")
+tarkista("collab_pakko: hylatty collab -> ei julkaisua", t[0]["tila"] == "virhe" and not any(pa.endswith("media_publish") for _, pa, _ in k))
+
 print("\n— portit: rikkinaiset rivit eivat koske verkkoon —")
 for nimi, r in [("tuntematon tili", rivi(tili="ei-ole")),
                 ("ei mediakenttaa", rivi(kuva=None)),

@@ -2070,23 +2070,22 @@
       "markusdunder"
     ],
     "video": "media/bodium-takana-2-4.mp4",
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/bodium-takana-2-4-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/bodium-takana-2-4-kansi.jpg",
+    "collab_pakko": true
   },
   {
     "id": "mm-bodiumin-takana-1",
     "otsikko": "mm-bodiumin-takana-1 (julkaise_kaikkialle)",
     "tili": "miikameier",
     "caption": "Bodiumin takana 1/4: Promptaamo hoitaa Bodiumin koodaamisen\n\nMe ollaan Markuksen kanssa osakkaina Bodiumissa ja työskennellään Promptaamossa\nPromptaamon työkalut on rakennettu niin, et päivitykset tulee alta aika yksikön ja todella maltillisilla kustannuksilla. Tätä on tekoälykoodaus ja tätä on promptaamo!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
-    "aika": "2026-12-15T18:00:00+02:00",
-    "tila": "virhe",
+    "aika": "2026-12-16T18:00:00+02:00",
+    "tila": "odottaa",
     "collab": [
       "bodium.io",
       "markusdunder"
     ],
     "video": "media/mm-bodiumin-takana-1.mp4",
-    "creation_id": "18658638598007747",
-    "virhe": "{\"error\":{\"message\":\"Fatal\",\"code\":-1,\"type\":\"OAuthException\",\"error_subcode\":2207085,\"is_transient\":false,\"error_user_msg\":\"Sisäinen palvelinvirhe. Yritä myöhemmin uudelleen.\",\"error_user_title\":\"Yleinen sisäinen virhe\",\"fbtrace_id\":\"AEUdCzyssZdqSdFfd4mwh2Y\"}}",
-    "ajoyrityksia": 3
+    "collab_pakko": true
   },
   {
     "id": "era-lf3-k4",
