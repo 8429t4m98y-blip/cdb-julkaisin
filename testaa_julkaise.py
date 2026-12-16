@@ -46,6 +46,8 @@ def lataa(jono, kutsut, kaada_rivilla=None):
                 return {"id": f"LAPSI_{tilat['lapsia']}"}
             return {"id": "CID_UUSI"}
         tilat["julkaistut"] += 1
+        if kaada_rivilla == "fatal":
+            raise urllib.error.HTTPError("u", 400, "b", {}, io.BytesIO(b'{"error":{"code":-1,"error_subcode":2207085}}'))
         if kaada_rivilla == "publish":
             raise urllib.error.HTTPError("u", 400, "b", {}, io.BytesIO(b'{"error":{"code":100}}'))
         return {"id": f"MEDIA_{tilat['julkaistut']}"}
@@ -111,6 +113,9 @@ tarkista("ilman login-tokenia kuten ennen", k and all(p["access_token"] == "T" f
 
 t, k, _ = aja([rivi(collab=["x"], collab_pakko=True)], kaada_rivilla="collab")
 tarkista("collab_pakko: hylatty collab -> ei julkaisua", t[0]["tila"] == "virhe" and not any(pa.endswith("media_publish") for _, pa, _ in k))
+
+t, k, _ = aja([rivi(kuva=None, video="media/v.mp4")], kaada_rivilla="fatal")
+tarkista("2207085: uusinta tekee uuden kontin", t[0]["tila"] == "virhe" and "creation_id" not in t[0])
 
 print("\n— portit: rikkinaiset rivit eivat koske verkkoon —")
 for nimi, r in [("tuntematon tili", rivi(tili="ei-ole")),

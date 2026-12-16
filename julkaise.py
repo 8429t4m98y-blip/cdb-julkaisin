@@ -730,6 +730,8 @@ def main():
             item["virhe"] = msg
             item["ajoyrityksia"] = item.get("ajoyrityksia", 0) + 1
             virheita += 1
+            if "2207085" in msg:
+                item.pop("creation_id", None)   # sama kontti kaatui 3/3: uusinta tekee uuden
             tallenna(jono)   # creation_id jää riville: uusinta jatkaa samaa konttia
             jaljella = MAX_AJOYRITYKSET - item["ajoyrityksia"]
             print(f"  ✗ VIRHE: {msg}")
