@@ -37,6 +37,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
+          IG_LOGIN_TOKEN: ${{ secrets.IG_LOGIN_TOKEN }}   # @miikameierin reelit
         run: python3 julkaise.py
 
       - name: Tallenna jonon tila (merkitse julkaistut)

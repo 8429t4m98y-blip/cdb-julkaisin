@@ -94,6 +94,21 @@ tarkista("video menee REELSina", any(p.get("media_type") == "REELS" for _, _, p 
 tarkista("videon osoite release_basesta", any(p.get("video_url") == "https://rel/x/media/v.mp4" for _, _, p in k if "video_url" in p))
 tarkista("monologin tili-id valittu", any("17841435019135389" in pa for _, pa, _ in k))
 
+print("\n— @miikameierin reelit omalla tokenilla (2207085, 16.12.2026) —")
+os.environ["IG_LOGIN_TOKEN"] = "LT"
+t, k, _ = aja([rivi(kuva=None, video="media/v.mp4", tili="miikameier")])
+tarkista("miikameierin video: jokainen kutsu login-tokenilla", k and all(p["access_token"] == "LT" for _, _, p in k))
+t, k, _ = aja([rivi(tili="miikameier")])
+tarkista("miikameierin kuva yha FB-tokenilla", k and all(p["access_token"] == "T" for _, _, p in k))
+t, k, _ = aja([rivi(kuva=None, video="media/v.mp4", tili="monologi")])
+tarkista("monologin video yha FB-tokenilla", k and all(p["access_token"] == "T" for _, _, p in k))
+_m, _ = lataa([], [])
+tarkista("login-token -> graph.instagram.com", _m.osoite({"access_token": "LT"}) == _m.IG_BASE)
+tarkista("FB-token -> graph.facebook.com", _m.osoite({"access_token": "T"}) == _m.BASE)
+del os.environ["IG_LOGIN_TOKEN"]
+t, k, _ = aja([rivi(kuva=None, video="media/v.mp4", tili="miikameier")])
+tarkista("ilman login-tokenia kuten ennen", k and all(p["access_token"] == "T" for _, _, p in k))
+
 print("\n— portit: rikkinaiset rivit eivat koske verkkoon —")
 for nimi, r in [("tuntematon tili", rivi(tili="ei-ole")),
                 ("ei mediakenttaa", rivi(kuva=None)),

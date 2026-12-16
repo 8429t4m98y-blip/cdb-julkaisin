@@ -46,6 +46,11 @@ import urllib.request
 from datetime import datetime, timezone
 
 BASE = "https://graph.facebook.com/v25.0"
+# @miikameierilla ei ole Facebook-sivua, ja sen reelit kaatuivat FB-tokenilla 5/5
+# virheeseen 2207085 (28.10.–15.12.2026). Video menee siksi Instagram-kirjautumisen
+# omalla tokenilla ja osoitteella. Kuvat ja karusellit toimivat FB-tokenilla kuten ennen.
+IG_BASE = "https://graph.instagram.com/v25.0"
+IG_LOGIN_TILIT = ("miikameier",)
 HERE = os.path.dirname(os.path.abspath(__file__))
 KUIVA = "--kuiva" in sys.argv[1:]   # S4: ei sivuvaikutuksia, vain `KUIVA:`-rivit
 JONO_PATH = os.path.join(HERE, "jono.json")
@@ -233,19 +238,36 @@ def tallenna(jono):
         f.write("\n")
 
 
+def login_token():
+    return (os.environ.get("IG_LOGIN_TOKEN") or "").strip()
+
+
+def osoite(params):
+    """Kutsun osoite tokenin mukaan: Instagram-kirjautumisen token toimii vain IG_BASEssa."""
+    lt = login_token()
+    return IG_BASE if lt and params.get("access_token") == lt else BASE
+
+
+def rivin_token(tili, laji, token):
+    """Rivin token. Ilman IG_LOGIN_TOKENia kaikki toimii kuten ennen."""
+    if tili in IG_LOGIN_TILIT and laji == "video" and login_token():
+        return login_token()
+    return token
+
+
 def api_post(path, params):
     if KUIVA:   # takaportti: kaikki Graph API -kirjoitukset kulkevat tästä
-        print(f"KUIVA: POST {BASE}/{path} (ei lähetetty)")
+        print(f"KUIVA: POST {osoite(params)}/{path} (ei lähetetty)")
         return {"id": "KUIVA"}
     data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(f"{BASE}/{path}", data=data, method="POST")
+    req = urllib.request.Request(f"{osoite(params)}/{path}", data=data, method="POST")
     with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as r:
         return json.loads(r.read())
 
 
 def api_get(path, params):
     q = urllib.parse.urlencode(params)
-    with urllib.request.urlopen(f"{BASE}/{path}?{q}", timeout=HTTP_TIMEOUT) as r:
+    with urllib.request.urlopen(f"{osoite(params)}/{path}?{q}", timeout=HTTP_TIMEOUT) as r:
         return json.loads(r.read())
 
 
@@ -602,6 +624,7 @@ def main():
             try:
                 tili, ig_id = valitse_tili(item, tilit)
                 laji, url = media_osoite(item, raw_base, release_base)
+                rtoken = rivin_token(tili, laji, token)
                 story_url = story_osoite(item, laji, url, release_base)
             except RuntimeError as e:
                 item["story_virhe"] = str(e)
@@ -611,7 +634,7 @@ def main():
                 print(f"  ✗ {item.get('id')} (story): {e}")
                 continue
             print(f"→ {item['id']}: story puuttuu, yritys {item.get('story_yrityksia', 0) + 1}/{MAX_AJOYRITYKSET} → @{tili}")
-            if not hoida_story(ig_id, token, story_url, item, jono, aika, tarkista_tili=True):
+            if not hoida_story(ig_id, rtoken, story_url, item, jono, aika, tarkista_tili=True):
                 virheita += 1
             continue
 
@@ -621,6 +644,7 @@ def main():
         try:
             tili, ig_id = valitse_tili(item, tilit)
             laji, url = media_osoite(item, raw_base, release_base)
+            rtoken = rivin_token(tili, laji, token)
             story_url = story_osoite(item, laji, url, release_base)
             if not (item.get("caption") or "").strip():
                 raise RuntimeError("rivillä ei ole kuvatekstiä (caption)")
@@ -643,7 +667,7 @@ def main():
         # yhtäkään merkkiä siitä että se on jo Instagramissa.
         # ⇒ Tarkistus ajetaan JOKAISELLE erääntyneelle riville, ei vain
         # uusinnoille ja kesken jääneille. Hinta: yksi GET per erääntynyt rivi.
-        vanha = jo_julkaistu(ig_id, token, item["caption"])
+        vanha = jo_julkaistu(ig_id, rtoken, item["caption"])
         if vanha:
             print(f"→ {item['id']} oli jo tilillä (media_id={vanha}) — merkitään julkaistuksi, ei julkaista uudelleen.")
             item["tila"] = "julkaistu"
@@ -655,7 +679,7 @@ def main():
             item.pop("lapsi_idt", None)
             tallenna(jono)
             if story_url and not item.get("story_media_id"):
-                if not hoida_story(ig_id, token, story_url, item, jono, aika, tarkista_tili=True):
+                if not hoida_story(ig_id, rtoken, story_url, item, jono, aika, tarkista_tili=True):
                     virheita += 1
             continue
         if uusinta:
@@ -680,14 +704,14 @@ def main():
         if KUIVA:
             print(f"KUIVA: julkaisisi {item['id']} → @{tili} ({laji})")
             if story_url:
-                hoida_story(ig_id, token, story_url, item, jono, aika, tarkista_tili=False)
+                hoida_story(ig_id, rtoken, story_url, item, jono, aika, tarkista_tili=False)
             continue
         print(f"→ Julkaistaan {item['id']} → @{tili} ({laji}) …")
         try:
             if laji == "karuselli":
-                media_id = julkaise_karuselli(ig_id, token, url, item, merkitse, merkitse_lapset)
+                media_id = julkaise_karuselli(ig_id, rtoken, url, item, merkitse, merkitse_lapset)
             else:
-                media_id = julkaise_media(ig_id, token, laji, url, item, merkitse)
+                media_id = julkaise_media(ig_id, rtoken, laji, url, item, merkitse)
             item["tila"] = "julkaistu"
             item["media_id"] = media_id
             item["julkaistu_aika"] = nyt.isoformat()
@@ -711,7 +735,7 @@ def main():
         else:
             # Story vasta kun reel on ulkona ja tila levyllä (try:n ulkopuolella),
             # jotta storyn virhe ei koskaan johda reelin uusintaan.
-            if story_url and not hoida_story(ig_id, token, story_url, item, jono, aika, tarkista_tili=False):
+            if story_url and not hoida_story(ig_id, rtoken, story_url, item, jono, aika, tarkista_tili=False):
                 virheita += 1
 
     tallenna(jono)   # varmistus; tila on kirjoitettu jo joka rivin jälkeen
