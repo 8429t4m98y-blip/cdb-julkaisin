@@ -2175,5 +2175,15 @@
     "tila": "odottaa",
     "video": "media/mon-j36-k4-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j36-k5-julkaisu",
+    "otsikko": "mon-j36-k5-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Ku mä fillaroin ja kuuntelen samalla podcastia, nii ajatukset lähtee johonki ihan muuhun aiheeseen. Mut jos mä vaan fillaroin ja mietin sitä omaa ajankäyttöä, nii ne asiat yleensä ratkee siinä matkalla.\n\nNää tuntuu kyl niin typerälle, ku ne sanoo ääneen. Silti hyvä muistutus taas itelle 🚲",
+    "aika": "2026-12-20T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j36-k5-julkaisu.mp4",
+    "story": true
   }
 ]
