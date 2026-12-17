@@ -2165,5 +2165,15 @@
     "tila": "odottaa",
     "video": "media/mon-j36-k3-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j36-k4-julkaisu",
+    "otsikko": "mon-j36-k4-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Sain Juholta uuden treeniohjelman, ja ekat viikot tuntuu aina ihan kevennysviikolta. Pääsee vähän testailee uusia liikkeitä ja setuppeja, ja hakee niitä sarjapainoja.\n\nLisäks mulla on pitkään ollu jalat neljä kertaa viikossa, ja nyt ne tulee enää kaks kertaa. Nii pelkkä yläkroppa tuntuu ihan lastenleikiltä 😅",
+    "aika": "2026-12-19T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j36-k4-julkaisu.mp4",
+    "story": true
   }
 ]
