@@ -2145,5 +2145,15 @@
     ],
     "media_id": "18039770435911263",
     "julkaistu_aika": "2026-12-16T16:00:19.965987+00:00"
+  },
+  {
+    "id": "mon-j36-k2-julkaisu",
+    "otsikko": "mon-j36-k2-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Jossain kohtaa työhaastatteluissa aletaan ihan varmasti kysyy, millaiset tekoälytyökalut sulla on käytössä. Vähän niinku jotain kielitaitoa nyt. Et millanen agenttisalkku sulla on, ja tsekkaako joku agentti esim. sun sähköpostit.\n\nJa samalla mä haistoin bisnestä. Ois siistiä alkaa opettaa jengille, mitä siel työkalupakissa vois olla!",
+    "aika": "2026-12-17T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j36-k2-julkaisu.mp4",
+    "story": true
   }
 ]
