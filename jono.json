@@ -2167,9 +2167,12 @@
     "tili": "monologi",
     "caption": "Bodiumiin voi tulla vaikka 60 muutosta yhdessä päivityksessä, ja tekoäly tsekkaa ne mun puolesta. Jos se säästää 2 minuuttia per muutos, niin se on jo 2 tuntia mun työaikaa.\n\nEihä mulla mitää oikeeta mittaria oo, mut uskon vilpittömästi siihe, et kyl sen täytyy säästää 😆 Ja vaikkei säästäis, niin se on tuonut mulle tämmösen työmoraalin. Eiks se oo kuitenki täysin hyvä veruke käyttää sitä 😌",
     "aika": "2026-12-18T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j36-k3-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "17941807815407416",
+    "julkaistu_aika": "2026-12-18T16:00:22.943670+00:00",
+    "story_media_id": "18141751168742793"
   },
   {
     "id": "mon-j36-k4-julkaisu",
