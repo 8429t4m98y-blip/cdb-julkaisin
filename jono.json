@@ -2236,13 +2236,15 @@
     "tili": "cdb",
     "caption": "Miksi teemme valmennusseminaarin? Suomesta puuttuu kulttuuri, jossa valmentajat kehittävät ammattitaitoaan yhdessä ja kokeneemmat jakavat osaamistaan vähemmän kokeneille.\n\nVALMENNUSSEMINAARI\nLauantai 6.2.2027, Salmisaaren Lipan auditorio, Helsinki\n\nJuho Suomi (@juhosuom): kehityskauden ravitsemus\nTuomas Rytkönen (@atleettinenpartasuu): ohjelmointi ja periodisaatio\nUtti Hietala (@uttihietala): arki matalassa rasvaprosentissa\nLoppupaneeli: puhujat vastaavat yleisön kysymyksiin\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €. Vähintään viiden hengen ryhmä saa liput hintaan 59 € / henkilö.\n\nLiput: coachesdatabase.fi/?k=pitka-1\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmennuskoulutus #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #valmentajakoulutus #yhteisö #personaltrainer",
     "aika": "2026-12-18T19:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 18.12.: «Voitko ajastaa nämä nyt seuraavalle 2 viikolle eri päiville» · hook B (Miika 18.12. «B-hook-tyyli on paras») · kuvateksti CDB-lopulla ja uusi päivä (Miika 18.12. «tee samanlainen tuohon klippiin … tänään julkaistaan jo klippi 1. Ja ensi viikolle ehkä klippi 2 ja 3 ja sitten seuraavalle klippi 4 ja 5»)",
     "collab": [
       "miikameier",
       "eveluhtala"
     ],
-    "video": "media/cdb-evevideo-1-b.mp4"
+    "video": "media/cdb-evevideo-1-b.mp4",
+    "media_id": "18140611936784067",
+    "julkaistu_aika": "2026-12-18T17:00:19.617829+00:00"
   },
   {
     "id": "cdb-evevideo-2",
