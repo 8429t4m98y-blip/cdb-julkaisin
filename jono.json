@@ -2180,9 +2180,12 @@
     "tili": "monologi",
     "caption": "Sain Juholta uuden treeniohjelman, ja ekat viikot tuntuu aina ihan kevennysviikolta. Pääsee vähän testailee uusia liikkeitä ja setuppeja, ja hakee niitä sarjapainoja.\n\nLisäks mulla on pitkään ollu jalat neljä kertaa viikossa, ja nyt ne tulee enää kaks kertaa. Nii pelkkä yläkroppa tuntuu ihan lastenleikiltä 😅",
     "aika": "2026-12-19T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j36-k4-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18143219257655562",
+    "julkaistu_aika": "2026-12-19T16:00:31.568864+00:00",
+    "story_media_id": "17927611581455242"
   },
   {
     "id": "mon-j36-k5-julkaisu",
@@ -2256,9 +2259,11 @@
     "id": "cdb-evevideo-1-uusi",
     "otsikko": "cdb-evevideo-1-uusi (uusinta, ääni korjattu)",
     "aika": "2026-12-19T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/cdb-evevideo-1-c.mp4",
-    "hyvaksynta": "Miika 19.12.: «korjata kaikki ne klipit. Ottaa pois ja julkaista uudelleen silleen, että se ei pätki» · sama kuvateksti kuin 18.12. julkaistu cdb-evevideo-1 (media 18140611936784067, ääni puuttui 0,8–3,0 s)"
+    "hyvaksynta": "Miika 19.12.: «korjata kaikki ne klipit. Ottaa pois ja julkaista uudelleen silleen, että se ei pätki» · sama kuvateksti kuin 18.12. julkaistu cdb-evevideo-1 (media 18140611936784067, ääni puuttui 0,8–3,0 s)",
+    "media_id": "18362596966175146",
+    "julkaistu_aika": "2026-12-19T16:00:31.568864+00:00"
   },
   {
     "id": "cdb-evevideo-2",
