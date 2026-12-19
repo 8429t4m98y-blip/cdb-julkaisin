@@ -97,6 +97,16 @@ def vie(polku, tagi):
         sys.exit(f"✗ tiedostonimessä on välilyönti tai ääkkösiä: {nimi!r} — nimeä uudelleen.")
     koko = os.path.getsize(polku)
 
+    # ⛔ Äänen lomitusportti (CDB 19.12.): Instagram hukkaa äänen 0,8–3,0 s, jos ääni on
+    # alussa isoina paloina. Even klippi 1 meni näin rikki 18.12. Älä poista.
+    tyokalut = os.path.abspath(os.path.join(HERE, "..", "..", "..", "tools"))
+    if os.path.isfile(os.path.join(tyokalut, "korjaa_lomitus.py")):
+        sys.path.insert(0, tyokalut)
+        from korjaa_lomitus import vaadi_ehja
+        print(f"  ✓ äänen lomitus ehjä: {vaadi_ehja(polku)} kehystä/pala")
+    else:
+        print("  ⚠️ korjaa_lomitus.py ei löytynyt: lomitusta ei tarkistettu")
+
     rel = hae_tai_luo_release(tagi)
     if any(a["name"] == nimi for a in rel.get("assets", [])):
         sys.exit(f"✗ liite {nimi!r} on jo tagissa {tagi!r}. Poista ensin: "
