@@ -2350,5 +2350,15 @@
     "tila": "odottaa",
     "video": "media/mon-wrapped-3.mp4",
     "story": true
+  },
+  {
+    "id": "mon-wrapped-2",
+    "otsikko": "mon-wrapped-2 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "En etsi parisuhdetta, mut oon silti Tinderissä, Hingessä ja lähdin Krista matchmakingiin?\n\nKontrastiero vanhaan on vaan niin iso, koska aiemmin oon priorisoinu parisuhteen etsimistä ja nyt koen, et oon valmis siihen, mutta en käytä aikaani siihen juuri ollenkaan.",
+    "aika": "2026-12-24T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-2.mp4",
+    "story": true
   }
 ]
