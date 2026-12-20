@@ -2360,5 +2360,14 @@
     "tila": "odottaa",
     "video": "media/mon-wrapped-2.mp4",
     "story": true
+  },
+  {
+    "id": "mon-wrapped-1",
+    "otsikko": "mon-wrapped-1 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Pelasin golfia viis vuotta ammatiks ja yritin tienata elantoni palloa lyömällä. Uraa ei tullu, mut ei tarvi kiikkustuolissa sit harmitella ettei ees kokeillu. Ja poikkeuksellisesti oon tosi onnellinne, että golfista jäi kuitenki hyvä harrastus, eikä laji kuollu kokonaa, vaikka ammattilaisuus jäi.\n\nTosin sen veeran se verotti, että yksilökisoihin mua ei kyllä enää saa. Tai sit pitäs muuttaa asennetta. Joukkueskaboista oon tykänny tosi paljon 💪🏻",
+    "aika": "2026-12-25T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-1.mp4"
   }
 ]
