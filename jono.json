@@ -2195,9 +2195,12 @@
     "tili": "monologi",
     "caption": "Ku mä fillaroin ja kuuntelen samalla podcastia, nii ajatukset lähtee johonki ihan muuhun aiheeseen. Mut jos mä vaan fillaroin ja mietin sitä omaa ajankäyttöä, nii ne asiat yleensä ratkee siinä matkalla.\n\nNää tuntuu kyl niin typerälle, ku ne sanoo ääneen. Silti hyvä muistutus taas itelle 🚲",
     "aika": "2026-12-20T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j36-k5-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18193827226417000",
+    "julkaistu_aika": "2026-12-20T16:00:17.069294+00:00",
+    "story_media_id": "17902688406614862"
   },
   {
     "id": "mk-22",
@@ -2205,7 +2208,7 @@
     "tili": "cdb",
     "caption": "Tuomas Rytkönen (@atleettinenpartasuu) puhuu CDB:n valmennusseminaarissa aiheesta «Pitkän ja lyhyen aikavälin ohjelmointi ja periodisaatio».\n\nLuennolla Tuomas käy läpi, mitä tutkimusnäyttö kertoo periodisoinnista ja ohjelmoinnista, ja miten näyttö ja valmennuskokemus yhdistetään harjoituskausien ja treeniohjelmien suunnittelussa.\n\nTuomas on liikuntabiologi (LitM) ja Athletican fysiikkavalmentaja, joka on valmentanut ammatikseen 15 vuotta.\n\nSeminaari on lauantaina 6.2.2027 Helsingissä. Tuomaksen luento alkaa klo 12.15, ja päivä päättyy paneeliin, jossa Tuomas, Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala) vastaavat yleisön kysymyksiin.\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €.\n\nLiput: coachesdatabase.fi/?k=rytkonen\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #periodisaatio #voimaharjoittelu #harjoitusohjelma",
     "aika": "2026-12-20T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 17.12.: «postaus on ok … ajastaa noi postaukset»",
     "collab": [
       "atleettinenpartasuu"
@@ -2213,7 +2216,9 @@
     "kuvat": [
       "kuvat/mk-22-01.jpg",
       "kuvat/mk-22-02.jpg"
-    ]
+    ],
+    "media_id": "18141667093679723",
+    "julkaistu_aika": "2026-12-20T16:00:17.069294+00:00"
   },
   {
     "id": "mk-24",
