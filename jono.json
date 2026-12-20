@@ -2383,5 +2383,15 @@
     "aika": "2026-12-26T18:00:00+02:00",
     "tila": "odottaa",
     "video": "media/mon-wrapped-6.mp4"
+  },
+  {
+    "id": "mon-wrapped-7",
+    "otsikko": "mon-wrapped-7 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Faija oli yökylässä ja aamul oli kiire, ja mä olin ihan turha äkäpussi.\n\nSe harmitti viel pitkään jälkikäteen. Miten mä voin käyttäytyy noin just niitä kohtaan ketkä on lähimpänä 🤷🏻‍♂️",
+    "aika": "2026-12-27T10:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-7.mp4",
+    "story": true
   }
 ]
