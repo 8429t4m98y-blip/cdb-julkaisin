@@ -2393,5 +2393,14 @@
     "tila": "odottaa",
     "video": "media/mon-wrapped-7.mp4",
     "story": true
+  },
+  {
+    "id": "mon-wrapped-8",
+    "otsikko": "mon-wrapped-8 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Mahtuuko mun elämään toista ihmistä tällä hetkellä ja oisinkohan faijana liian kiree?\n\nMä oon tosi uraorientoitunu tällä hetkellä ja kaikki aikataulut menee mun mukaan, nii miten tähän ikinä mahtuis joku toinen tyyppi? Ja jos joskus lapsia siunaantuis, oisinko mä faijana jotenkin tosi kiree?",
+    "aika": "2026-12-27T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-8.mp4"
   }
 ]
