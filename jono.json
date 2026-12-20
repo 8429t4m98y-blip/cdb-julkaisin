@@ -2374,5 +2374,14 @@
     "tila": "odottaa",
     "video": "media/mon-wrapped-1.mp4",
     "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-1-kansi.jpg"
+  },
+  {
+    "id": "mon-wrapped-6",
+    "otsikko": "mon-wrapped-6 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Tatuoinnit on ikuisia ja siks siinä ei pidä sniiduilla, mut toki ei mitää överimääriäkä kaataa rahaa 🤔\n\nHaluun tatskata oikeen jalan ja tiedän jo kelle mä meen. Mut vast ehkä vuoden tai kahen päästä, ku tietää tarkemmin mitä sinne jalkaan haluaa ja fyrkka on kerätty.",
+    "aika": "2026-12-26T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-6.mp4"
   }
 ]
