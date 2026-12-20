@@ -2382,7 +2382,8 @@
     "caption": "Tatuoinnit on ikuisia ja siks siinä ei pidä sniiduilla, mut toki ei mitää överimääriäkä kaataa rahaa 🤔\n\nHaluun tatskata oikeen jalan ja tiedän jo kelle mä meen. Mut vast ehkä vuoden tai kahen päästä, ku tietää tarkemmin mitä sinne jalkaan haluaa ja fyrkka on kerätty.",
     "aika": "2026-12-26T18:00:00+02:00",
     "tila": "odottaa",
-    "video": "media/mon-wrapped-6.mp4"
+    "video": "media/mon-wrapped-6.mp4",
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-6-kansi.jpg"
   },
   {
     "id": "mon-wrapped-7",
@@ -2392,7 +2393,8 @@
     "aika": "2026-12-27T10:00:00+02:00",
     "tila": "odottaa",
     "video": "media/mon-wrapped-7.mp4",
-    "story": true
+    "story": true,
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-7-kansi.jpg"
   },
   {
     "id": "mon-wrapped-8",
@@ -2401,6 +2403,7 @@
     "caption": "Mahtuuko mun elämään toista ihmistä tällä hetkellä ja oisinkohan faijana liian kiree?\n\nMä oon tosi uraorientoitunu tällä hetkellä ja kaikki aikataulut menee mun mukaan, nii miten tähän ikinä mahtuis joku toinen tyyppi? Ja jos joskus lapsia siunaantuis, oisinko mä faijana jotenkin tosi kiree?",
     "aika": "2026-12-27T18:00:00+02:00",
     "tila": "odottaa",
-    "video": "media/mon-wrapped-8.mp4"
+    "video": "media/mon-wrapped-8.mp4",
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-8-kansi.jpg"
   }
 ]
