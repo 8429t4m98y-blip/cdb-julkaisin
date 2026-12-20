@@ -2340,5 +2340,15 @@
     "aika": "2026-12-22T18:00:00+02:00",
     "tila": "odottaa",
     "video": "media/mon-wrapped-4.mp4"
+  },
+  {
+    "id": "mon-wrapped-3",
+    "otsikko": "mon-wrapped-3 (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Vuos sitte lähin hakee särkylääkettä hirveeseen pääkipuun, ku burana ei auttanu yhtää. Sit yhtäkkii huomaan et mä makaan Peijaksen neurologian osastolla, ku selkäydinnäytteestä löyty aivokalvontulehdus.\n\nOli kyl random keissi keskel kisadieettiä. Ei siihe tulehduksee sit ollu mitää hoitoo ja se lähti itestää pois. On kyl mieleenpainuva muisto 😁",
+    "aika": "2026-12-23T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-wrapped-3.mp4",
+    "story": true
   }
 ]
