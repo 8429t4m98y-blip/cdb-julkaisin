@@ -2043,9 +2043,11 @@
     "tili": "cdb",
     "caption": "Valmennusseminaarissa puhuvat Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala). Päivän lopuksi he vastaavat yhdessä yleisön kysymyksiin loppupaneelissa.\n\nLauantaina 6.2.2027 Helsingissä. Liput: coachesdatabase.fi/?k=cdb-eve-k1\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
     "aika": "2026-12-21T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 13.12.: «Even-klipit on hyvät. Ajasta ne»",
-    "video": "media/cdb-eve-k1.mp4"
+    "video": "media/cdb-eve-k1.mp4",
+    "media_id": "17899164252476008",
+    "julkaistu_aika": "2026-12-21T16:00:33.812275+00:00"
   },
   {
     "id": "cdb-eve-k2",
@@ -2334,9 +2336,11 @@
     "tili": "monologi",
     "caption": "Kuulin salilla ku joku alle 18v kundi tokas kaverilleen puhelimes \"olipa kiva kuulla susta pitkästä aikaa\".\n\nMä käännyin ihan kattoo ja hymyilin. Tommonen pieni kohteliaisuus tekee jotenki sairaan hyvän fiiliksen.",
     "aika": "2026-12-21T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-5.mp4",
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-5-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-5-kansi.jpg",
+    "media_id": "18104807849388560",
+    "julkaistu_aika": "2026-12-21T16:00:33.812275+00:00"
   },
   {
     "id": "mon-wrapped-4",
