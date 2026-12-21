@@ -2449,5 +2449,20 @@
       "mikkefriman"
     ],
     "video": "media/era-lf3-k6.mp4"
+  },
+  {
+    "id": "mm-bodiumin-takana-bonus",
+    "otsikko": "Bodiumin takana bonus (Markus, Promptaamon idea)",
+    "tili": "miikameier",
+    "caption": "Bodiumin takana, bonus: mistä Promptaamon idea lähti\n\nEnnen -> ohjelmiston saaminen tuotantoon saattoi kestää puolesta vuodesta vuoteen...\nNyt -> Promptaamossa vibekoodaus mahdollistaa, että asiat menee nopeesti tuotantoon ja lopputulos on just sitä mitä halutaan!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
+    "aika": "2027-01-13T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "bodium.io",
+      "markusdunder"
+    ],
+    "video": "media/mm-bodiumin-takana-bonus.mp4",
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mm-bodiumin-takana-bonus-kansi.jpg",
+    "collab_pakko": true
   }
 ]
