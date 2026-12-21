@@ -2410,5 +2410,18 @@
     "tila": "odottaa",
     "video": "media/mon-wrapped-8.mp4",
     "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-8-kansi.jpg"
+  },
+  {
+    "id": "mm-bodiumin-takana-3",
+    "otsikko": "mm-bodiumin-takana-3 (julkaise_kaikkialle)",
+    "tili": "miikameier",
+    "caption": "Bodiumin takana 3/4: kauanko sovelluksen päivitys kestää?\n\nEnnen -> muutos kesti puoli vuotta tai vuoden. Ja jos se olikin pielessä, taas puoli vuotta lisää...\nNyt -> Promptaamolla päivitykset menee läpi päivissä, ja asiakkaan tuote menee jo viikossa ihan sairaasti eteenpäin!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
+    "aika": "2026-12-30T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "bodium.io",
+      "markusdunder"
+    ],
+    "video": "media/mm-bodiumin-takana-3.mp4"
   }
 ]
