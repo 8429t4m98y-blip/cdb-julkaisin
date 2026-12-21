@@ -2464,5 +2464,20 @@
     "video": "media/mm-bodiumin-takana-bonus.mp4",
     "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mm-bodiumin-takana-bonus-kansi.jpg",
     "collab_pakko": true
+  },
+  {
+    "id": "mm-bodiumin-takana-4",
+    "otsikko": "Bodiumin takana 4/4 (treenaajat koodaa treenisovelluksen)",
+    "tili": "miikameier",
+    "caption": "Bodiumin takana 4/4: meidän vahvuus on, et treenaajat koodaa treenisovelluksen\n\nEnnen -> kymmenen vuotta valmennusta Excelillä ja WhatsAppilla. Lisäks useita muita treenisovelluksia käyttäneenä, niistä puuttu aina jotain...\nNyt -> Meillä on kokemus ja ymmärrys treeniäpeistä ja valmennusalustan vaatimuksista, jolloin se ammattitaito varmistaa, et sovellukseen tulee just sitä mitä halutaan!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
+    "aika": "2027-01-06T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "bodium.io",
+      "markusdunder"
+    ],
+    "video": "media/mm-bodiumin-takana-4.mp4",
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mm-bodiumin-takana-4-kansi.jpg",
+    "collab_pakko": true
   }
 ]
