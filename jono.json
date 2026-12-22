@@ -2280,13 +2280,15 @@
     "tili": "cdb",
     "caption": "Voiko tavallinen treenaaja tulla valmennusseminaariin? Totta kai. Puhujat kertovat asiat niin, että ne voi viedä suoraan omaan treeniin ja syömiseen.\n\nVALMENNUSSEMINAARI\nLauantai 6.2.2027, Salmisaaren Lipan auditorio, Helsinki\n\nJuho Suomi (@juhosuom): kehityskauden ravitsemus\nTuomas Rytkönen (@atleettinenpartasuu): ohjelmointi ja periodisaatio\nUtti Hietala (@uttihietala): arki matalassa rasvaprosentissa\nLoppupaneeli: puhujat vastaavat yleisön kysymyksiin\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €. Vähintään viiden hengen ryhmä saa liput hintaan 59 € / henkilö.\n\nLiput: coachesdatabase.fi/?k=pitka-2\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmennuskoulutus #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #treeni #ravitsemus #salitreeni",
     "aika": "2026-12-22T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 18.12.: «Voitko ajastaa nämä nyt seuraavalle 2 viikolle eri päiville» · hook B (Miika 18.12. «B-hook-tyyli on paras») · kuvateksti CDB-lopulla ja uusi päivä (Miika 18.12. «tee samanlainen tuohon klippiin … tänään julkaistaan jo klippi 1. Ja ensi viikolle ehkä klippi 2 ja 3 ja sitten seuraavalle klippi 4 ja 5»)",
     "collab": [
       "miikameier",
       "eveluhtala"
     ],
-    "video": "media/cdb-evevideo-2-c.mp4"
+    "video": "media/cdb-evevideo-2-c.mp4",
+    "media_id": "18081816542460032",
+    "julkaistu_aika": "2026-12-22T16:00:17.910803+00:00"
   },
   {
     "id": "cdb-evevideo-3",
@@ -2348,9 +2350,11 @@
     "tili": "monologi",
     "caption": "35-vuotiaana uudestaan kisalavalle? Mitään en oo oikeesti vielä päättäny, mutta ajatus ainaki kutkuttaa 💪🏻\n\nUskon myös, että saisin inhimillisemmän kokemuksen tokasta kisadieetistä, jolloin se ei verottais, niin paljoa muusta elämästä.\n\nMutta lisää pohdintaa asian tiimoilta monologi.podcast 15. jaksossa ✌🏻",
     "aika": "2026-12-22T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-4.mp4",
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-4-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-4-kansi.jpg",
+    "media_id": "18143882584553486",
+    "julkaistu_aika": "2026-12-22T16:00:17.910803+00:00"
   },
   {
     "id": "mon-wrapped-3",
