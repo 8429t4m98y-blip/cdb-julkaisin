@@ -2065,7 +2065,7 @@
     "tili": "miikameier",
     "caption": "Bodiumin takana 2/4: mitä oman sovelluksen koodaus maksaa 💸\n\nEnnen -> koodari kuukaudeks, kymmenen muutosta, 10k ellei jopa 100k\nNyt -> ei rajoituksia, kustannus on tosi matala ja nopeus älytön. Sekä lopputuloksena saadaa just sitä mitä halutaa 🤝\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
     "aika": "2026-12-23T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 13.12.: «Ajasta tämä jouluviikolle. – 23. päivä Miika Maier-tilille. Kello 18.»",
     "collab": [
       "bodium.io",
@@ -2073,7 +2073,9 @@
     ],
     "video": "media/bodium-takana-2-4.mp4",
     "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/bodium-takana-2-4-kansi.jpg",
-    "collab_pakko": true
+    "collab_pakko": true,
+    "media_id": "17963365740278440",
+    "julkaistu_aika": "2026-12-23T16:00:23.709208+00:00"
   },
   {
     "id": "mm-bodiumin-takana-1",
@@ -2228,9 +2230,11 @@
     "tili": "cdb",
     "caption": "Tuo neljä kollegaa mukaan seminaariin.\n\nVähintään viiden hengen ryhmä saa liput CDB:n valmennusseminaariin hintaan 59 € / henkilö koko myynnin ajan, kun ryhmä maksaa yhdellä laskulla. Yksittäinen lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €.\n\nLauantaina 6.2.2027 Helsingissä Juho Suomi (@juhosuom) puhuu kehityskauden ravitsemuksesta, Tuomas Rytkönen (@atleettinenpartasuu) ohjelmoinnista ja periodisaatiosta ja Utti Hietala (@uttihietala) arjesta matalassa rasvaprosentissa. Lopuksi puhujat vastaavat yleisön kysymyksiin. Tallenne kuuluu lippuun.\n\nKokoa porukka ja ilmoita ryhmän koko: info@coachesdatabase.fi\n\nYksittäiset liput: coachesdatabase.fi/?k=cdb-ryhma-joulu\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #personaltrainer #valmentajakoulutus #lihaskasvu",
     "aika": "2026-12-23T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 17.12.: «ajastaa noi postaukset»",
-    "kuva": "kuvat/mk-24-01.jpg"
+    "kuva": "kuvat/mk-24-01.jpg",
+    "media_id": "17892272058492103",
+    "julkaistu_aika": "2026-12-23T16:00:23.709208+00:00"
   },
   {
     "id": "mk-25",
@@ -2362,10 +2366,13 @@
     "tili": "monologi",
     "caption": "Vuos sitte lähin hakee särkylääkettä hirveeseen pääkipuun, ku burana ei auttanu yhtää. Sit yhtäkkii huomaan et mä makaan Peijaksen neurologian osastolla, ku selkäydinnäytteestä löyty aivokalvontulehdus.\n\nOli kyl random keissi keskel kisadieettiä. Ei siihe tulehduksee sit ollu mitää hoitoo ja se lähti itestää pois. On kyl mieleenpainuva muisto 😁",
     "aika": "2026-12-23T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-3.mp4",
     "story": true,
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-3-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-3-kansi.jpg",
+    "media_id": "18119434070122344",
+    "julkaistu_aika": "2026-12-23T16:00:23.709208+00:00",
+    "story_media_id": "18078768329760534"
   },
   {
     "id": "mon-wrapped-2",
