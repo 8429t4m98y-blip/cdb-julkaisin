@@ -2380,10 +2380,13 @@
     "tili": "monologi",
     "caption": "En etsi parisuhdetta, mut oon silti Tinderissä, Hingessä ja lähdin Krista matchmakingiin?\n\nKontrastiero vanhaan on vaan niin iso, koska aiemmin oon priorisoinu parisuhteen etsimistä ja nyt koen, et oon valmis siihen, mutta en käytä aikaani siihen juuri ollenkaan.",
     "aika": "2026-12-24T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-2.mp4",
     "story": true,
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-2-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-2-kansi.jpg",
+    "media_id": "18103403705414695",
+    "julkaistu_aika": "2026-12-24T16:00:17.007827+00:00",
+    "story_media_id": "17983623054177470"
   },
   {
     "id": "mon-wrapped-1",
@@ -2446,12 +2449,14 @@
     "tili": "teamera",
     "caption": "LIHAS TEKEE TYÖN, MYÖS RÄJÄHTÄVÄSSÄ TOISTOSSA 💥\n\nNegatiivinen vaihe tehdään hallitusti ja jarruttaen. Työntövaiheessa lähdetään räjähtävästi, mut annetaan lihaksen tehdä työ eikä oteta muuta kroppaa avuksi.\n\nValmennettaville ollaan puhuttu jousimaisesta liikkeestä: puristat vieterin kasaan, liike hidastuu ja lähtee pohjalta kiihtyen. Tavoite on tuottaa voimaa puhtaasti, kovaa ja hallitusti, mut ei tekniikan kustannuksella 💪🏻",
     "aika": "2026-12-24T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier",
       "mikkefriman"
     ],
-    "video": "media/era-lf3-k5.mp4"
+    "video": "media/era-lf3-k5.mp4",
+    "media_id": "18082135847619253",
+    "julkaistu_aika": "2026-12-24T16:00:17.007827+00:00"
   },
   {
     "id": "era-lf3-k6",
