@@ -2394,9 +2394,11 @@
     "tili": "monologi",
     "caption": "Pelasin golfia viis vuotta ammatiks ja yritin tienata elantoni palloa lyömällä. Uraa ei tullu, mut ei tarvi kiikkustuolissa sit harmitella ettei ees kokeillu. Ja poikkeuksellisesti oon tosi onnellinne, että golfista jäi kuitenki hyvä harrastus, eikä laji kuollu kokonaa, vaikka ammattilaisuus jäi.\n\nTosin sen veeran se verotti, että yksilökisoihin mua ei kyllä enää saa. Tai sit pitäs muuttaa asennetta. Joukkueskaboista oon tykänny tosi paljon 💪🏻",
     "aika": "2026-12-25T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-1.mp4",
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-1-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-1-kansi.jpg",
+    "media_id": "18090632165711048",
+    "julkaistu_aika": "2026-12-25T16:00:14.236593+00:00"
   },
   {
     "id": "mon-wrapped-6",
