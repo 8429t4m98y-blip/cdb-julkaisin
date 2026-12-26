@@ -2300,13 +2300,15 @@
     "tili": "cdb",
     "caption": "Miten seminaari sai alkunsa? Tutustuimme keväällä, ja halusimme viedä valmentajien yhteisöllisyyttä eteenpäin. Eve jänisti pitkään, kunnes elokuussa päätettiin, että nyt tehdään.\n\nKursseja on paljon, mutta lähes kaikki ovat etänä. Yhdessä oppiminen puuttuu.\n\nVALMENNUSSEMINAARI\nLauantai 6.2.2027, Salmisaaren Lipan auditorio, Helsinki\n\nJuho Suomi (@juhosuom): kehityskauden ravitsemus\nTuomas Rytkönen (@atleettinenpartasuu): ohjelmointi ja periodisaatio\nUtti Hietala (@uttihietala): arki matalassa rasvaprosentissa\nLoppupaneeli: puhujat vastaavat yleisön kysymyksiin\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €. Vähintään viiden hengen ryhmä saa liput hintaan 59 € / henkilö.\n\nLiput: coachesdatabase.fi/?k=pitka-3\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmennuskoulutus #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #valmennusala #livetapahtuma #yhteisöllisyys",
     "aika": "2026-12-26T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 18.12.: «Voitko ajastaa nämä nyt seuraavalle 2 viikolle eri päiville» · hook B (Miika 18.12. «B-hook-tyyli on paras») · kuvateksti CDB-lopulla ja uusi päivä (Miika 18.12. «tee samanlainen tuohon klippiin … tänään julkaistaan jo klippi 1. Ja ensi viikolle ehkä klippi 2 ja 3 ja sitten seuraavalle klippi 4 ja 5»)",
     "collab": [
       "miikameier",
       "eveluhtala"
     ],
-    "video": "media/cdb-evevideo-3-c.mp4"
+    "video": "media/cdb-evevideo-3-c.mp4",
+    "media_id": "18130522673513542",
+    "julkaistu_aika": "2026-12-26T16:00:13.379831+00:00"
   },
   {
     "id": "cdb-evevideo-4",
@@ -2406,9 +2408,11 @@
     "tili": "monologi",
     "caption": "Tatuoinnit on ikuisia ja siks siinä ei pidä sniiduilla, mut toki ei mitää överimääriäkä kaataa rahaa 🤔\n\nHaluun tatskata oikeen jalan ja tiedän jo kelle mä meen. Mut vast ehkä vuoden tai kahen päästä, ku tietää tarkemmin mitä sinne jalkaan haluaa ja fyrkka on kerätty.",
     "aika": "2026-12-26T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-6.mp4",
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-6-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-6-kansi.jpg",
+    "media_id": "17983895889159909",
+    "julkaistu_aika": "2026-12-26T16:00:13.379831+00:00"
   },
   {
     "id": "mon-wrapped-7",
