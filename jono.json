@@ -2420,10 +2420,13 @@
     "tili": "monologi",
     "caption": "Faija oli yökylässä ja aamul oli kiire, ja mä olin ihan turha äkäpussi.\n\nSe harmitti viel pitkään jälkikäteen. Miten mä voin käyttäytyy noin just niitä kohtaan ketkä on lähimpänä 🤷🏻‍♂️",
     "aika": "2026-12-27T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-wrapped-7.mp4",
     "story": true,
-    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-7-kansi.jpg"
+    "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mon-wrapped-7-kansi.jpg",
+    "media_id": "18083720300774649",
+    "julkaistu_aika": "2026-12-27T08:00:28.834369+00:00",
+    "story_media_id": "18196695409360643"
   },
   {
     "id": "mon-wrapped-8",
@@ -2470,12 +2473,14 @@
     "tili": "teamera",
     "caption": "KISAKUVAUKSET JÄI KESKEN HÄMEENLINNASSA 📸\n\nMikke oli Hämeenlinnan kisoissa kuvaamassa kavereita valmentajapassilla, samalla tavalla ku muutkin valmentajat ja huoltajat. Kisajärjestäjälle oli tullut valitus, ja kuvailut jäi siltä päivältä siihen. Loput kuvat Mikke räpsi yleisön puolelta. 🤷🏻‍♂️",
     "aika": "2026-12-27T10:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier",
       "mikkefriman"
     ],
-    "video": "media/era-lf3-k6.mp4"
+    "video": "media/era-lf3-k6.mp4",
+    "media_id": "18094220960282052",
+    "julkaistu_aika": "2026-12-27T08:00:28.834369+00:00"
   },
   {
     "id": "mm-bodiumin-takana-bonus",
