@@ -2515,5 +2515,18 @@
     "video": "media/mm-bodiumin-takana-4.mp4",
     "kansi_url": "https://raw.githubusercontent.com/8429t4m98y-blip/cdb-julkaisin/main/kuvat/mm-bodiumin-takana-4-kansi.jpg",
     "collab_pakko": true
+  },
+  {
+    "id": "era-lf3-k7",
+    "otsikko": "era-lf3-k7 (julkaise_kaikkialle)",
+    "tili": "teamera",
+    "caption": "JOKAINEN LIIKE MENI RESETTIIN 🔄\n\nKun Miika valmens itse itseään, progressio oli tosi tarkkaa: koko ajan pikkusteppi eteenpäin. Välillä mentiin formin kustannuksella ja voimaa haettiin vähän muualta, eikä tekniikka pysyny mukana.\n\nHeinäkuussa otettiin resetti ihan jokaiseen liikkeeseen 💪🏻",
+    "aika": "2026-12-31T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "miikameier",
+      "mikkefriman"
+    ],
+    "video": "media/era-lf3-k7.mp4"
   }
 ]
