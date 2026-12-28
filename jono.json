@@ -2657,5 +2657,15 @@
     "tila": "odottaa",
     "video": "media/mon-j37-k2-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j37-k3-julkaisu",
+    "otsikko": "mon-j37-k3-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Mä sain rippiristin silloin, ku kävin rippikoulun, ja sit mä hävitin sen. Nii päätin tatuoida sen mun rintaan, ja nyt jouluna mutsi oli ostanu sen mulle uudestaan.\n\nMuistan vieläki, kuinka usein pyörittelin sitä sormissa nuorena. Jotenkin tosi hassua, miten tommosesta asiasta voi tulla noin paljon muistoja 😌",
+    "aika": "2026-12-30T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j37-k3-julkaisu.mp4",
+    "story": true
   }
 ]
