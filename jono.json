@@ -2647,5 +2647,15 @@
     ],
     "video": "media/mon-j37-k1-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j37-k2-julkaisu",
+    "otsikko": "mon-j37-k2-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Joulusta jäi vähän tyhjä fiilis, vaikka oli sikakiva viettää aikaa läheisten kanssa. Kävin salilla ja juoksemassa, täytin ristikoita, katoin Amazing Racea ja sain tehtyy enemmän asioita ku olin kuvitellu.\n\nMut sit mä vaan menin urheilusuorituksesta toiseen ja tehtävästä tehtävään. Ja se väliaika oli jotenki semmosta hämärää harmaata aluetta 🤷🏻‍♂️",
+    "aika": "2026-12-29T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j37-k2-julkaisu.mp4",
+    "story": true
   }
 ]
