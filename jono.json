@@ -2634,5 +2634,18 @@
     "tila": "odottaa",
     "hyvaksynta": "Miika 28.12. klo 8.37: «voit viedä nyt jonoon kaikki»",
     "kuva": "kuvat/mk-28-su-01.jpg"
+  },
+  {
+    "id": "mon-j37-k1-julkaisu",
+    "otsikko": "mon-j37-k1-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Yhen viikon tauon jälkee uus jakso!! Miks joulusta jäi tyhjä fiilis? Myllykoskella ja Kouvolassa muistoja joka kulmas.\n\nJoulusta jäi vähän tyhjä fiilis, vaikka oli sika kiva viettää aikaa läheisten kanssa ja tein paljon kivoja juttuja. Todennäköisesti mä oon niin kuormittunut ja väsyksissä, et nuokuin joulupöydässä. Mietin, et voisko osa väsymyksestä johtua taas energiavajeestaki. Tai sit mulla oli vaan liian kovat odotukset joulua kohtaan.\n\nKävelin paljo Kouvola-Myllykoski akselilla, eli mun vanhoilla huudeilla. Joka kulmasta tuli jotain muistoja mieleen esim. vanhan koulun pihallaki olin kutosluokal ensitreffeillä. Me ei sanottu toisillemme sanaakaan ja puolen tunnin deitit oli siinä 😆 Kouvolassa muistan vieläki mun vanhojen kämppien rappukäytävän tuoksun ja hissin äänet.\n\nJakso 37 aiheita:\n◾️ Sain parhaan joululahjan moniin vuosiin\n◾️ Autokoulun opettaja huus mulle ku hyeena\n◾️ Mun 2 kk työ vedettiin vessanpöntöstä ales\n◾️ Rakennan järjestelmiä rakentamisen ilosta",
+    "aika": "2026-12-28T18:00:00+02:00",
+    "tila": "odottaa",
+    "collab": [
+      "miikameier"
+    ],
+    "video": "media/mon-j37-k1-julkaisu.mp4",
+    "story": true
   }
 ]
