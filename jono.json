@@ -2318,13 +2318,15 @@
     "tili": "cdb",
     "caption": "Seminaari kuvataan, ja jokainen lipun ostanut saa tallenteen. Miksi silti tulla paikan päälle? Näet alan huiput livenä, pääset kysymään heiltä itse ja tapaat muita valmentajia.\n\nVALMENNUSSEMINAARI\nLauantai 6.2.2027, Salmisaaren Lipan auditorio, Helsinki\n\nJuho Suomi (@juhosuom): kehityskauden ravitsemus\nTuomas Rytkönen (@atleettinenpartasuu): ohjelmointi ja periodisaatio\nUtti Hietala (@uttihietala): arki matalassa rasvaprosentissa\nLoppupaneeli: puhujat vastaavat yleisön kysymyksiin\n\nTallenne kuuluu lippuun. Lippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €. Vähintään viiden hengen ryhmä saa liput hintaan 59 € / henkilö.\n\nLiput: coachesdatabase.fi/?k=pitka-4\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmennuskoulutus #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #seminaari #livetapahtuma #verkostoituminen",
     "aika": "2026-12-28T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 18.12.: «Voitko ajastaa nämä nyt seuraavalle 2 viikolle eri päiville» · hook B (Miika 18.12. «B-hook-tyyli on paras») · kuvateksti CDB-lopulla ja uusi päivä (Miika 18.12. «tee samanlainen tuohon klippiin … tänään julkaistaan jo klippi 1. Ja ensi viikolle ehkä klippi 2 ja 3 ja sitten seuraavalle klippi 4 ja 5»)",
     "collab": [
       "miikameier",
       "eveluhtala"
     ],
-    "video": "media/cdb-evevideo-4-c.mp4"
+    "video": "media/cdb-evevideo-4-c.mp4",
+    "media_id": "17911264788478037",
+    "julkaistu_aika": "2026-12-28T16:00:17.090308+00:00"
   },
   {
     "id": "cdb-evevideo-5",
@@ -2641,12 +2643,15 @@
     "tili": "monologi",
     "caption": "Yhen viikon tauon jälkee uus jakso!! Miks joulusta jäi tyhjä fiilis? Myllykoskella ja Kouvolassa muistoja joka kulmas.\n\nJoulusta jäi vähän tyhjä fiilis, vaikka oli sika kiva viettää aikaa läheisten kanssa ja tein paljon kivoja juttuja. Todennäköisesti mä oon niin kuormittunut ja väsyksissä, et nuokuin joulupöydässä. Mietin, et voisko osa väsymyksestä johtua taas energiavajeestaki. Tai sit mulla oli vaan liian kovat odotukset joulua kohtaan.\n\nKävelin paljo Kouvola-Myllykoski akselilla, eli mun vanhoilla huudeilla. Joka kulmasta tuli jotain muistoja mieleen esim. vanhan koulun pihallaki olin kutosluokal ensitreffeillä. Me ei sanottu toisillemme sanaakaan ja puolen tunnin deitit oli siinä 😆 Kouvolassa muistan vieläki mun vanhojen kämppien rappukäytävän tuoksun ja hissin äänet.\n\nJakso 37 aiheita:\n◾️ Sain parhaan joululahjan moniin vuosiin\n◾️ Autokoulun opettaja huus mulle ku hyeena\n◾️ Mun 2 kk työ vedettiin vessanpöntöstä ales\n◾️ Rakennan järjestelmiä rakentamisen ilosta",
     "aika": "2026-12-28T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier"
     ],
     "video": "media/mon-j37-k1-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18143637415643811",
+    "julkaistu_aika": "2026-12-28T16:00:17.090308+00:00",
+    "story_media_id": "18107847230451416"
   },
   {
     "id": "mon-j37-k2-julkaisu",
