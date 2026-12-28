@@ -2677,5 +2677,15 @@
     "tila": "odottaa",
     "video": "media/mon-j37-k4-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j37-k5-julkaisu",
+    "otsikko": "mon-j37-k5-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Mä tein meille Bodiumiin oman projektinhallintasivun, ja laitoin sinne ensin 117 erilaista osiota. Ku tommost voi ehkä tarvita, ja tämmöst voi tarvita 😅 Nyt oon pikkuhiljaa karsinut niitä koko ajan pois.\n\nVois sitä kyl etukäteenki vähän miettii, et saanko mä tästä jotain apua. Mut mä oon se rakentaja, joka rakentaa vaan rakentamisen ilosta.",
+    "aika": "2027-01-01T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j37-k5-julkaisu.mp4",
+    "story": true
   }
 ]
