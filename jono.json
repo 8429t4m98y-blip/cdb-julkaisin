@@ -2667,5 +2667,15 @@
     "tila": "odottaa",
     "video": "media/mon-j37-k3-julkaisu.mp4",
     "story": true
+  },
+  {
+    "id": "mon-j37-k4-julkaisu",
+    "otsikko": "mon-j37-k4-julkaisu (julkaise_kaikkialle)",
+    "tili": "monologi",
+    "caption": "Rakensin Bodiumin kehitystyöhön automatiikkaa, et Claude hoitais hommia enemmän itse. Sit todettiin Markuksen kanssa, et tää mun systeemi on ihan paska ja se vaan sotkee meidän työnkulkua.\n\nKoko 2 kk duuni vedettiin vessanpöntöstä ales, ku se oli ihan liian monimutkainen. Nyt muutostoive kirjotetaan WhatsApp-ryhmään ja se vaan tehdään. Tuli muuten älyttömän paha fiilis, ku tajusin sen 😅",
+    "aika": "2026-12-31T18:00:00+02:00",
+    "tila": "odottaa",
+    "video": "media/mon-j37-k4-julkaisu.mp4",
+    "story": true
   }
 ]
