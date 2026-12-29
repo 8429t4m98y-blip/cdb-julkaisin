@@ -2550,12 +2550,14 @@
     "tili": "cdb",
     "caption": "Lippu maksaa 79 € enää sunnuntaihin 3.1. asti.\n\nTuomas Rytkönen (@atleettinenpartasuu) puhuu CDB:n valmennusseminaarissa aiheesta «Pitkän ja lyhyen aikavälin ohjelmointi ja periodisaatio».\n\nLuennolla Tuomas käy läpi, mitä tutkimusnäyttö kertoo periodisoinnista ja ohjelmoinnista, ja miten näyttö ja valmennuskokemus yhdistetään harjoituskausien ja treeniohjelmien suunnittelussa.\n\nTuomas on liikuntabiologi (LitM) ja Athletican fysiikkavalmentaja, joka on valmentanut ammatikseen 15 vuotta.\n\nSeminaari on lauantaina 6.2.2027 Helsingissä. Tuomaksen luento alkaa klo 12.15, ja päivä päättyy paneeliin, jossa Tuomas, Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala) vastaavat yleisön kysymyksiin.\n\nLippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €.\n\nLiput: coachesdatabase.fi/?k=uv-tuomas\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #periodisaatio #voimaharjoittelu #harjoitusohjelma",
     "aika": "2026-12-29T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 28.12. klo 8.37: «voit viedä nyt jonoon kaikki»",
     "kuvat": [
       "kuvat/mk-29-tuomas-01.jpg",
       "kuvat/mk-22-02.jpg"
-    ]
+    ],
+    "media_id": "18118213892266665",
+    "julkaistu_aika": "2026-12-29T16:00:18.272151+00:00"
   },
   {
     "id": "mk-28-to",
@@ -2659,9 +2661,12 @@
     "tili": "monologi",
     "caption": "Joulusta jäi vähän tyhjä fiilis, vaikka oli sikakiva viettää aikaa läheisten kanssa. Kävin salilla ja juoksemassa, täytin ristikoita, katoin Amazing Racea ja sain tehtyy enemmän asioita ku olin kuvitellu.\n\nMut sit mä vaan menin urheilusuorituksesta toiseen ja tehtävästä tehtävään. Ja se väliaika oli jotenki semmosta hämärää harmaata aluetta 🤷🏻‍♂️",
     "aika": "2026-12-29T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j37-k2-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18421902508088820",
+    "julkaistu_aika": "2026-12-29T16:00:18.272151+00:00",
+    "story_media_id": "18027221201957611"
   },
   {
     "id": "mon-j37-k3-julkaisu",
