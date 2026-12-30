@@ -2334,13 +2334,15 @@
     "tili": "cdb",
     "caption": "Päivän päättää loppupaneeli, jossa kaikki kolme puhujaa ovat samalla lavalla. Luvassa väittelyä ja vastauksia yleisön kysymyksiin.\n\nVALMENNUSSEMINAARI\nLauantai 6.2.2027, Salmisaaren Lipan auditorio, Helsinki\n\nJuho Suomi (@juhosuom): kehityskauden ravitsemus\nTuomas Rytkönen (@atleettinenpartasuu): ohjelmointi ja periodisaatio\nUtti Hietala (@uttihietala): arki matalassa rasvaprosentissa\nLoppupaneeli: puhujat vastaavat yleisön kysymyksiin\n\nLippu maksaa 79 € su 3.1. asti ja sen jälkeen 99 €. Vähintään viiden hengen ryhmä saa liput hintaan 59 € / henkilö.\n\nLiput: coachesdatabase.fi/?k=pitka-5\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmennuskoulutus #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #paneelikeskustelu #harjoittelunohjelmointi #urheiluravitsemus",
     "aika": "2026-12-30T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 18.12.: «Voitko ajastaa nämä nyt seuraavalle 2 viikolle eri päiville» · hook B (Miika 18.12. «B-hook-tyyli on paras») · kuvateksti CDB-lopulla ja uusi päivä (Miika 18.12. «tee samanlainen tuohon klippiin … tänään julkaistaan jo klippi 1. Ja ensi viikolle ehkä klippi 2 ja 3 ja sitten seuraavalle klippi 4 ja 5»)",
     "collab": [
       "miikameier",
       "eveluhtala"
     ],
-    "video": "media/cdb-evevideo-5-c.mp4"
+    "video": "media/cdb-evevideo-5-c.mp4",
+    "media_id": "18352082170275963",
+    "julkaistu_aika": "2026-12-30T16:00:16.566901+00:00"
   },
   {
     "id": "mon-wrapped-5",
@@ -2450,13 +2452,15 @@
     "tili": "miikameier",
     "caption": "Bodiumin takana 3/4: kauanko sovelluksen päivitys kestää?\n\nEnnen -> muutos kesti puoli vuotta tai vuoden. Ja jos se olikin pielessä, taas puoli vuotta lisää...\nNyt -> Promptaamolla päivitykset menee läpi päivissä, ja asiakkaan tuote menee jo viikossa ihan sairaasti eteenpäin!\n\nBodiumin koodin takana minä, @markusdunder ja @promptaamo.fi",
     "aika": "2026-12-30T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "bodium.io",
       "markusdunder"
     ],
     "video": "media/mm-bodiumin-takana-3.mp4",
-    "collab_pakko": true
+    "collab_pakko": true,
+    "media_id": "17984796953917269",
+    "julkaistu_aika": "2026-12-30T16:00:16.566901+00:00"
   },
   {
     "id": "era-lf3-k5",
@@ -2674,9 +2678,12 @@
     "tili": "monologi",
     "caption": "Mä sain rippiristin silloin, ku kävin rippikoulun, ja sit mä hävitin sen. Nii päätin tatuoida sen mun rintaan, ja nyt jouluna mutsi oli ostanu sen mulle uudestaan.\n\nMuistan vieläki, kuinka usein pyörittelin sitä sormissa nuorena. Jotenkin tosi hassua, miten tommosesta asiasta voi tulla noin paljon muistoja 😌",
     "aika": "2026-12-30T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j37-k3-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18153027118597340",
+    "julkaistu_aika": "2026-12-30T16:00:16.566901+00:00",
+    "story_media_id": "18131794360917557"
   },
   {
     "id": "mon-j37-k4-julkaisu",
