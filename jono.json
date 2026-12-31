@@ -2528,12 +2528,14 @@
     "tili": "teamera",
     "caption": "JOKAINEN LIIKE MENI RESETTIIN 🔄\n\nKun Miika valmens itse itseään, progressio oli tosi tarkkaa: koko ajan pikkusteppi eteenpäin. Välillä mentiin formin kustannuksella ja voimaa haettiin vähän muualta, eikä tekniikka pysyny mukana.\n\nHeinäkuussa otettiin resetti ihan jokaiseen liikkeeseen 💪🏻",
     "aika": "2026-12-31T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "collab": [
       "miikameier",
       "mikkefriman"
     ],
-    "video": "media/era-lf3-k7.mp4"
+    "video": "media/era-lf3-k7.mp4",
+    "media_id": "18458042713121163",
+    "julkaistu_aika": "2026-12-31T16:00:13.236837+00:00"
   },
   {
     "id": "era-lf3-k8",
@@ -2693,9 +2695,12 @@
     "tili": "monologi",
     "caption": "Rakensin Bodiumin kehitystyöhön automatiikkaa, et Claude hoitais hommia enemmän itse. Sit todettiin Markuksen kanssa, et tää mun systeemi on ihan paska ja se vaan sotkee meidän työnkulkua.\n\nKoko 2 kk duuni vedettiin vessanpöntöstä ales, ku se oli ihan liian monimutkainen. Nyt muutostoive kirjotetaan WhatsApp-ryhmään ja se vaan tehdään. Tuli muuten älyttömän paha fiilis, ku tajusin sen 😅",
     "aika": "2026-12-31T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j37-k4-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18038922446702517",
+    "julkaistu_aika": "2026-12-31T16:00:13.236837+00:00",
+    "story_media_id": "17908018164612156"
   },
   {
     "id": "mon-j37-k5-julkaisu",
