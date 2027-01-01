@@ -2598,9 +2598,11 @@
     "tili": "cdb",
     "caption": "Lippu maksaa 79 € vielä kolme päivää.\n\nCDB:n valmennusseminaarin lippu maksaa 79 € su 3.1. asti. Maanantaista 4.1. alkaen lippu maksaa 99 €.\n\nLauantaina 6.2.2027 Juho Suomi (@juhosuom) puhuu kehityskauden ravitsemuksesta, Tuomas Rytkönen (@atleettinenpartasuu) ohjelmoinnista ja periodisaatiosta ja Utti Hietala (@uttihietala) arjesta matalassa rasvaprosentissa.\n\nPäivä päättyy paneeliin. Paikka on Salmisaari, Helsinki.\n\nLiput: coachesdatabase.fi/?k=uv-hinta-pe\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari",
     "aika": "2027-01-01T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "hyvaksynta": "Miika 28.12. klo 8.37: «voit viedä nyt jonoon kaikki»",
-    "kuva": "kuvat/mk-30-01.jpg"
+    "kuva": "kuvat/mk-30-01.jpg",
+    "media_id": "18125597770956032",
+    "julkaistu_aika": "2027-01-01T16:00:11.512390+00:00"
   },
   {
     "id": "mk-28-la",
@@ -2710,8 +2712,11 @@
     "tili": "monologi",
     "caption": "Mä tein meille Bodiumiin oman projektinhallintasivun, ja laitoin sinne ensin 117 erilaista osiota. Ku tommost voi ehkä tarvita, ja tämmöst voi tarvita 😅 Nyt oon pikkuhiljaa karsinut niitä koko ajan pois.\n\nVois sitä kyl etukäteenki vähän miettii, et saanko mä tästä jotain apua. Mut mä oon se rakentaja, joka rakentaa vaan rakentamisen ilosta.",
     "aika": "2027-01-01T18:00:00+02:00",
-    "tila": "odottaa",
+    "tila": "julkaistu",
     "video": "media/mon-j37-k5-julkaisu.mp4",
-    "story": true
+    "story": true,
+    "media_id": "18138058141705400",
+    "julkaistu_aika": "2027-01-01T16:00:11.512390+00:00",
+    "story_media_id": "17980505328191639"
   }
 ]
