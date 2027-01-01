@@ -2718,5 +2718,31 @@
     "media_id": "18138058141705400",
     "julkaistu_aika": "2027-01-01T16:00:11.512390+00:00",
     "story_media_id": "17980505328191639"
+  },
+  {
+    "id": "mk-33",
+    "otsikko": "mk-33 (päivän ohjelma)",
+    "tili": "cdb",
+    "caption": "Tältä näyttää CDB:n valmennusseminaarin päivä lauantaina 6.2.2027.\n\nOvet aukeavat klo 8.30 Salmisaaressa, Helsingissä.\n\n9.00 Juho Suomi (@juhosuom): Kehityskauden ravitsemus\n12.15 Tuomas Rytkönen (@atleettinenpartasuu): Pitkän ja lyhyen aikavälin ohjelmointi ja periodisaatio\n14.30 Utti Hietala (@uttihietala): Arki matalassa rasvaprosentissa\n16.30 Loppupaneeli, jossa kaikki kolme vastaavat yleisön kysymyksiin\n\nLounastauko on klo 11.00–12.15, ja lounas on omakustanteinen.\n\nLippu maksaa 99 €.\n\nLiput: coachesdatabase.fi/?k=ohjelma-0104\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #fitnessvalmennus #ravitsemus #ohjelmointi",
+    "aika": "2027-01-04T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 1.1.2027 klo 18.35: «1 kyllä»",
+    "kuvat": [
+      "kuvat/mk-33-01.jpg",
+      "kuvat/mk-33-02.jpg"
+    ]
+  },
+  {
+    "id": "mk-34",
+    "otsikko": "mk-34 (sponsorit)",
+    "tili": "cdb",
+    "caption": "Haluatteko yrityksenä mukaan CDB:n valmennusseminaariin?\n\nSeminaari on lauantaina 6.2.2027 Helsingissä. Puhujina ovat Tuomas Rytkönen (@atleettinenpartasuu), Juho Suomi (@juhosuom) ja Utti Hietala (@uttihietala), ja yleisönä on personal trainereita, verkkovalmentajia, fitnessvalmentajia ja fitnessurheilijoita.\n\nKumppaniksi voi tulla kolmella tasolla: pääkumppani 1 000 €, taukokumppani 500 € ja tukija 200 € (+ alv). Tasot ja edut ovat toisessa kuvassa.\n\nKumppaniksi ehtii perjantaihin 22.1. asti. Lisätietoa: coachesdatabase.fi tai sähköpostitse info@coachesdatabase.fi.\n\nCOACHES' DATABASE\n@miikameier @eveluhtala\n\n#valmennus #fitness #cdb #coachesdatabase #valmentaja #valmennusosaaminen #ammattivalmentaja #urheiluvalmennus #valmentajuus #valmennusseminaari #yhteistyö #kumppanuus #sponsorointi",
+    "aika": "2027-01-05T18:00:00+02:00",
+    "tila": "odottaa",
+    "hyvaksynta": "Miika 1.1.2027 klo 18.35: «1 kyllä»",
+    "kuvat": [
+      "kuvat/mk-34-01.jpg",
+      "kuvat/mk-34-02.jpg"
+    ]
   }
 ]
